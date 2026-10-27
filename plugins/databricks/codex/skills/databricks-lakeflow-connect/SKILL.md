@@ -1,6 +1,6 @@
 ---
 name: databricks-lakeflow-connect
-description: "Build managed ingestion pipelines into Databricks using Lakeflow Connect. Use when ingesting from SaaS apps (Salesforce, Workday Reports, ServiceNow, Google Analytics 4, HubSpot, Confluence) or databases (SQL Server cloud and on-prem; PostgreSQL/MySQL CDC in PuPr) into Unity Catalog with serverless pipelines."
+description: "Build Lakeflow Connect managed ingestion pipelines from databases into Unity Catalog: SQL Server cloud and on-prem (change tracking or CDC), PostgreSQL and MySQL CDC, query-based ingestion. For SaaS applications (Salesforce, Workday, ServiceNow, SharePoint, ads, Jira, ...) and Kafka, use databricks-lakeflow-connect-saas."
 compatibility: Requires databricks CLI (>= v0.294.0)
 metadata:
   version: "0.1.0"
@@ -40,7 +40,8 @@ Decide this before you build. Lakeflow Connect is the managed **pull** path for 
 
 | If the source is... | Use | Skill |
 |---|---|---|
-| A SaaS app or database with a managed connector (Salesforce, Workday, ServiceNow, GA4, HubSpot, Confluence, SQL Server, ...) | **Lakeflow Connect** | this skill |
+| A database with a managed connector (SQL Server, PostgreSQL, MySQL, query-based) | **Lakeflow Connect** | this skill |
+| A SaaS app (Salesforce, Workday, ServiceNow, SharePoint, ...) or a Kafka / RabbitMQ topic | **Lakeflow Connect** | **databricks-lakeflow-connect-saas** |
 | Files on cloud object storage (S3 / ADLS / GCS) | Auto Loader | **databricks-pipelines** |
 | A source you want to query in place, no copy | Lakehouse Federation | — |
 | An app or device that **pushes** events at you | Zerobus | **databricks-zerobus-ingest** |
@@ -54,20 +55,14 @@ Full reasoning, including the Federation-vs-Connect and Auto-Loader-vs-Connect t
 
 Lakeflow Connect ships connectors at multiple release stages. **GA** and **Public Preview** connectors are production-supported; **Beta** and **Private Preview** are early-access and not production-supported.
 
+**SaaS applications and Kafka / RabbitMQ (about 74 connectors):** use the **databricks-lakeflow-connect-saas** skill.
+
 ### GA connectors
 
 Full coverage in this skill, except rows whose Reference is a public docs page.
 
 | Source | Type | Auth | Reference |
 |--------|------|------|-----------|
-| Salesforce (Sales / Service / etc.) | SaaS pull | OAuth U2M / mTLS | [1-saas-connectors.md](references/1-saas-connectors.md) |
-| Workday Reports (RaaS) | SaaS pull | OAuth refresh token / basic | [1-saas-connectors.md](references/1-saas-connectors.md) |
-| ServiceNow | SaaS pull | OAuth U2M / basic | [1-saas-connectors.md](references/1-saas-connectors.md) |
-| Google Analytics 4 | SaaS pull (via BigQuery) | Service-account JSON | [1-saas-connectors.md](references/1-saas-connectors.md) |
-| HubSpot | SaaS pull | OAuth | [1-saas-connectors.md](references/1-saas-connectors.md) |
-| Confluence | SaaS pull | OAuth | [1-saas-connectors.md](references/1-saas-connectors.md) |
-| NetSuite | SaaS pull | Token-based authentication (TBA) | [NetSuite connector docs](https://docs.databricks.com/ingestion/lakeflow-connect/netsuite) |
-| Dynamics 365 | SaaS pull (via Azure Synapse Link) | OAuth U2M | [Dynamics 365 connector docs](https://docs.databricks.com/ingestion/lakeflow-connect/d365) |
 | SQL Server (cloud) | Database CDC | DB user + change tracking / CDC | [2-database-connectors.md](references/2-database-connectors.md) |
 | SQL Server (on-prem) | Database CDC | DB user + ExpressRoute / Direct Connect | [2-database-connectors.md](references/2-database-connectors.md) |
 
@@ -85,13 +80,8 @@ Production-supported. Configuration may evolve before GA. Deep coverage is being
 
 ### Beta and Private Preview
 
-Early-access connectors are not production-supported. The list changes month to month; check the [public connector reference](https://docs.databricks.com/ingestion/lakeflow-connect/) for current availability: each connector's pipeline page states its status under the title. Covered here:
+Early-access connectors are not production-supported. The list changes month to month; check the [public connector reference](https://docs.databricks.com/ingestion/lakeflow-connect/) for current availability: each connector's pipeline page states its status under the title.
 
-| Source | Type | Auth | Reference |
-|--------|------|------|-----------|
-| Workday HCM | SaaS pull | OAuth refresh token | [1-saas-connectors.md](references/1-saas-connectors.md) |
-| Google Ads | SaaS pull | OAuth | [1-saas-connectors.md](references/1-saas-connectors.md) |
-| Meta Ads | SaaS pull | OAuth | [1-saas-connectors.md](references/1-saas-connectors.md) |
 
 For the Lakeflow-Connect-vs-Auto-Loader-vs-Federation-vs-Delta-Sharing decision, see [4-ingestion-decision-tree.md](references/4-ingestion-decision-tree.md).
 
@@ -137,7 +127,7 @@ databricks pipelines create --json '{
 }'
 ```
 
-For a DAB-authored version (the production path), see [1-saas-connectors.md](references/1-saas-connectors.md).
+For SaaS connectors, including the bundle form with a schedule, see the **databricks-lakeflow-connect-saas** skill.
 
 ---
 
@@ -167,7 +157,6 @@ That asymmetry is one more reason to author with a Declarative Automation Bundle
 
 | Topic | File | When to read |
 |-------|------|--------------|
-| SaaS connectors (Salesforce, Workday Reports, ServiceNow, GA4, HubSpot, Confluence) | [1-saas-connectors.md](references/1-saas-connectors.md) | Unified SaaS pattern, per-connector deltas, OAuth flows, DAB stubs |
 | Database connectors (SQL Server cloud + on-prem) | [2-database-connectors.md](references/2-database-connectors.md) | Gateway pattern, change tracking vs CDC, network setup |
 | Ingestion decision tree | [4-ingestion-decision-tree.md](references/4-ingestion-decision-tree.md) | Lakeflow Connect vs Auto Loader vs Lakehouse Federation vs Delta Sharing |
 | Troubleshooting and monitoring | [5-troubleshooting-and-monitoring.md](references/5-troubleshooting-and-monitoring.md) | Event log queries, common errors, escalation pointers |
@@ -226,7 +215,6 @@ CREATE TABLE main.salesforce_raw.account FROM CONNECTION my_salesforce_conn;
 
 - **Triggered only, no continuous mode** — pipelines run on a schedule or on-demand, never continuously. Check the connector reference for the latest status.
 - **Compute-only billing** — Lakeflow Connect is billed in DBUs (no per-row fee). Database connectors also incur classic-compute gateway DBUs in addition to the serverless ingestion pipeline DBUs. See the [pricing page](https://www.databricks.com/product/pricing/lakeflow-connect) for current rates.
-- **Salesforce auth is OAuth U2M only** — no machine-to-machine, no basic auth. Connection creation requires a UI walk-through.
 - **Database staging retention is 30 days** by default in the UC Volume between the gateway and the ingestion pipeline.
 - **Limits per pipeline** — most SaaS connectors cap at 250 tables per pipeline. Split across multiple pipelines if needed.
 - **This lands raw tables** — Lakeflow Connect writes source-faithful tables (the ingestion landing zone). Build the medallion Bronze/Silver/Gold transforms on top of them with **databricks-pipelines**.

@@ -272,16 +272,35 @@
       "version": "0.1.0"
     },
     "databricks-lakeflow-connect": {
-      "description": "Build managed ingestion pipelines into Databricks using Lakeflow Connect.",
+      "description": "Build Lakeflow Connect managed ingestion pipelines from databases into Unity Catalog: SQL Server cloud and on-prem (change tracking or CDC), PostgreSQL and MySQL CDC, query-based ingestion. For Saa...",
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
         "assets/databricks.png",
         "assets/databricks.svg",
-        "references/1-saas-connectors.md",
         "references/2-database-connectors.md",
         "references/4-ingestion-decision-tree.md",
         "references/5-troubleshooting-and-monitoring.md"
+      ],
+      "repo_dir": "skills",
+      "version": "0.1.0"
+    },
+    "databricks-lakeflow-connect-saas": {
+      "description": "Build Lakeflow Connect managed ingestion pipelines from SaaS applications into Unity Catalog: Customer 360 (Salesforce, HubSpot, Dynamics 365, Marketo, Salesforce Marketing Cloud, Google Ads, Meta...",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/databricks.png",
+        "assets/databricks.svg",
+        "references/authoring.md",
+        "references/customer-360.md",
+        "references/finance.md",
+        "references/operations.md",
+        "references/productivity.md",
+        "references/sources.json",
+        "references/streaming.md",
+        "references/troubleshooting.md",
+        "scripts/sources.py"
       ],
       "repo_dir": "skills",
       "version": "0.1.0"

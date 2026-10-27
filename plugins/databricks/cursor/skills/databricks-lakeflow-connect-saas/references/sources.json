@@ -1,0 +1,1675 @@
+{
+ "source": "https://docs.databricks.com/aws/en/sitemap.xml",
+ "category_sources": [
+  "https://www.databricks.com/blog/unify-your-marketing-data-lakeflow-connect",
+  "https://www.databricks.com/blog/unify-your-productivity-and-ai-data-lakeflow-connect"
+ ],
+ "connectors": [
+  {
+   "key": "1password-event-logs",
+   "name": "1Password Event Logs",
+   "line_of_business": "Operations",
+   "subcategory": "Security",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for 1Password Event Logs from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "audit_events",
+    "item_usages",
+    "sign_in_attempts"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/1password-event-logs"
+  },
+  {
+   "key": "aha",
+   "name": "Aha!",
+   "line_of_business": "Productivity",
+   "subcategory": "Collaboration",
+   "category_source": "blog",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Aha! from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [],
+   "source_table_examples": [],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/aha"
+  },
+  {
+   "key": "akamai-waf",
+   "name": "Akamai WAF",
+   "line_of_business": "Operations",
+   "subcategory": "Security",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Akamai WAF from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "akamai_waf_events"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/akamai-waf"
+  },
+  {
+   "key": "amplitude",
+   "name": "Amplitude",
+   "line_of_business": "Customer 360",
+   "subcategory": "Experience",
+   "category_source": "blog",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Amplitude from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "annotations",
+    "cohorts",
+    "events",
+    "events_list"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/amplitude-overview"
+  },
+  {
+   "key": "anaplan",
+   "name": "Anaplan",
+   "line_of_business": "Finance",
+   "subcategory": null,
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. Workspace admins can control access to this feature from the Previews page by opting into the Anaplan connector preview. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "audit_events",
+    "users"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/anaplan"
+  },
+  {
+   "key": "anthropic",
+   "name": "Anthropic",
+   "line_of_business": "Productivity",
+   "subcategory": "AI",
+   "category_source": "blog",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Anthropic from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "audit_log_activities",
+    "chats",
+    "organizations",
+    "users"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/anthropic"
+  },
+  {
+   "key": "anysphere-audit-logs",
+   "name": "Anysphere Audit Logs",
+   "line_of_business": "Operations",
+   "subcategory": "Security",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Anysphere Audit Logs from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "audit_logs"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/anysphere-audit-logs"
+  },
+  {
+   "key": "anysphere-organization",
+   "name": "Anysphere Organization",
+   "line_of_business": "Operations",
+   "subcategory": "Security",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. Workspace admins can control access to this feature from the Previews page by opting into the Lakeflow Connect for Anysphere Org preview. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "organization_group_members",
+    "organization_groups",
+    "organization_members"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/anysphere-organization"
+  },
+  {
+   "key": "asana",
+   "name": "Asana",
+   "line_of_business": "Productivity",
+   "subcategory": "Collaboration",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Asana from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": true,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "projects",
+    "tasks",
+    "users"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/asana"
+  },
+  {
+   "key": "atlassian-audit-logs",
+   "name": "Atlassian Audit Logs",
+   "line_of_business": "Operations",
+   "subcategory": "Security",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Atlassian Audit Logs from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "audit_logs"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/atlassian-audit-logs"
+  },
+  {
+   "key": "azure-devops",
+   "name": "Azure DevOps",
+   "line_of_business": "Productivity",
+   "subcategory": "Collaboration",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Azure DevOps from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "commits",
+    "projects",
+    "pull_requests",
+    "work_items"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/azure-devops"
+  },
+  {
+   "key": "box-audit-logs",
+   "name": "Box Audit Logs",
+   "line_of_business": "Operations",
+   "subcategory": "Security",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Box Audit Logs from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "event_logs"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/box-audit-logs"
+  },
+  {
+   "key": "celigo",
+   "name": "Celigo",
+   "line_of_business": "Operations",
+   "subcategory": "IT",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Celigo from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "audit_logs"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/celigo"
+  },
+  {
+   "key": "confluence",
+   "name": "Confluence",
+   "line_of_business": "Productivity",
+   "subcategory": "Enterprise knowledge",
+   "category_source": "blog",
+   "stage": "GA",
+   "stage_note": "",
+   "admin_enables_preview": false,
+   "browser_sign_in": true,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": 250,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "blogposts",
+    "pages"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/confluence"
+  },
+  {
+   "key": "cribl",
+   "name": "Cribl",
+   "line_of_business": "Operations",
+   "subcategory": "IT",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Cribl from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "audit_log",
+    "pipelines",
+    "worker_groups"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/cribl"
+  },
+  {
+   "key": "crowdstrike-falcon-event-stream",
+   "name": "CrowdStrike Falcon Event Stream",
+   "line_of_business": "Operations",
+   "subcategory": "Security",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for CrowdStrike Falcon Event Stream from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "events"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/crowdstrike-falcon-event-stream"
+  },
+  {
+   "key": "d365",
+   "name": "Microsoft Dynamics 365",
+   "line_of_business": "Customer 360",
+   "subcategory": "Relationship",
+   "category_source": "blog",
+   "stage": "GA",
+   "stage_note": "",
+   "admin_enables_preview": false,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": 250,
+   "source_schema_examples": [],
+   "source_table_examples": [
+    "account",
+    "contact"
+   ],
+   "extra_pages": [
+    "parquet-source-setup"
+   ],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/d365"
+  },
+  {
+   "key": "github",
+   "name": "GitHub",
+   "line_of_business": "Productivity",
+   "subcategory": "Collaboration",
+   "category_source": "blog",
+   "stage": "Beta",
+   "stage_note": "",
+   "admin_enables_preview": false,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "<your_org_name>"
+   ],
+   "source_table_examples": [
+    "pull_requests",
+    "repositories"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/github-overview"
+  },
+  {
+   "key": "gitlab",
+   "name": "GitLab",
+   "line_of_business": "Productivity",
+   "subcategory": "Collaboration",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for GitLab from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": true,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "commits",
+    "issues",
+    "merge_requests",
+    "projects"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/gitlab"
+  },
+  {
+   "key": "glean",
+   "name": "Glean",
+   "line_of_business": "Productivity",
+   "subcategory": "Enterprise knowledge",
+   "category_source": "blog",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Glean from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "insights",
+    "shortcuts"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/glean"
+  },
+  {
+   "key": "gmail",
+   "name": "Gmail",
+   "line_of_business": "Productivity",
+   "subcategory": "Email",
+   "category_source": "blog",
+   "stage": "Beta",
+   "stage_note": "",
+   "admin_enables_preview": false,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "message_labels",
+    "messages"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/gmail"
+  },
+  {
+   "key": "google-ads",
+   "name": "Google Ads",
+   "line_of_business": "Customer 360",
+   "subcategory": "Acquisition",
+   "category_source": "blog",
+   "stage": "Beta",
+   "stage_note": "",
+   "admin_enables_preview": false,
+   "browser_sign_in": true,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": 250,
+   "source_schema_examples": [
+    "<account-id>",
+    "<customer-account-id>"
+   ],
+   "source_table_examples": [
+    "<table1>",
+    "<table2>",
+    "custom_report",
+    "table2"
+   ],
+   "extra_pages": [
+    "concepts"
+   ],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/google-ads"
+  },
+  {
+   "key": "google-analytics",
+   "name": "Google Analytics Raw Data",
+   "line_of_business": "Customer 360",
+   "subcategory": "Acquisition",
+   "category_source": "blog",
+   "stage": "GA",
+   "stage_note": "",
+   "admin_enables_preview": false,
+   "browser_sign_in": true,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": 250,
+   "source_schema_examples": [
+    "analytics_XXXXXXXXX"
+   ],
+   "source_table_examples": [
+    "events",
+    "events_intraday"
+   ],
+   "extra_pages": [
+    "concepts"
+   ],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/google-analytics"
+  },
+  {
+   "key": "google-analytics-aggregated",
+   "name": "Google Analytics Aggregated",
+   "line_of_business": "Customer 360",
+   "subcategory": "Acquisition",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Google Analytics Aggregated from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "custom_report",
+    "traffic_acquisition_session_source_medium_report",
+    "website_overview"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/google-analytics-aggregated"
+  },
+  {
+   "key": "google-drive",
+   "name": "Google Drive",
+   "line_of_business": "Productivity",
+   "subcategory": "Enterprise knowledge",
+   "category_source": "blog",
+   "stage": "GA",
+   "stage_note": "",
+   "admin_enables_preview": false,
+   "browser_sign_in": true,
+   "preview_channel_in_docs": true,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [],
+   "source_table_examples": [],
+   "extra_pages": [
+    "source-setup-service-account",
+    "source-setup-u2m",
+    "source-setup-u2m-databricks-managed"
+   ],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/google-drive"
+  },
+  {
+   "key": "google-search-console",
+   "name": "Google Search Console",
+   "line_of_business": "Customer 360",
+   "subcategory": "Acquisition",
+   "category_source": "blog",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Google Search Console from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "search_analytics_all_fields",
+    "search_analytics_by_page",
+    "sites"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/google-search-console"
+  },
+  {
+   "key": "google-workspace",
+   "name": "Google Workspace",
+   "line_of_business": "Operations",
+   "subcategory": "Security",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Google Workspace from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": true,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "gmail",
+    "login"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/google-workspace"
+  },
+  {
+   "key": "hubspot",
+   "name": "HubSpot",
+   "line_of_business": "Customer 360",
+   "subcategory": "Relationship",
+   "category_source": "blog",
+   "stage": "Beta (part)",
+   "stage_note": "Ingestion from HubSpot CRM Hub is in Beta. See Configure OAuth for HubSpot ingestion.",
+   "admin_enables_preview": false,
+   "browser_sign_in": true,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": 250,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "contacts",
+    "marketing_emails"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/hubspot-overview"
+  },
+  {
+   "key": "jira",
+   "name": "Jira",
+   "line_of_business": "Productivity",
+   "subcategory": "Collaboration",
+   "category_source": "blog",
+   "stage": "Beta",
+   "stage_note": "",
+   "admin_enables_preview": false,
+   "browser_sign_in": true,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": 250,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "issues",
+    "projects"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/jira"
+  },
+  {
+   "key": "kafka",
+   "name": "Kafka",
+   "line_of_business": "Streaming",
+   "subcategory": "Message bus",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": true,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [],
+   "source_table_examples": [
+    "N"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/kafka"
+  },
+  {
+   "key": "linkedin-ads",
+   "name": "LinkedIn Ads",
+   "line_of_business": "Customer 360",
+   "subcategory": "Acquisition",
+   "category_source": "blog",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. Workspace admins can control access to this feature from the Previews page by opting into the Lakeflow Connect for LinkedIn Ads preview. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": true,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "<ad-account-id>",
+    "<first-ad-account-id>",
+    "<second-ad-account-id>",
+    "default"
+   ],
+   "source_table_examples": [
+    "account_history",
+    "account_user_history",
+    "ad_analytics_by_campaign_report",
+    "ad_analytics_by_creative_report",
+    "campaign_group_history"
+   ],
+   "extra_pages": [
+    "concepts"
+   ],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/linkedin-ads"
+  },
+  {
+   "key": "marketo",
+   "name": "Marketo",
+   "line_of_business": "Customer 360",
+   "subcategory": "Engagement",
+   "category_source": "blog",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. Workspace admins can enable it from the Previews page by opting into the Lakeflow Connect for Marketo preview. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "activity_1",
+    "leads"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/marketo"
+  },
+  {
+   "key": "meta-ads",
+   "name": "Meta Ads",
+   "line_of_business": "Customer 360",
+   "subcategory": "Acquisition",
+   "category_source": "blog",
+   "stage": "Beta",
+   "stage_note": "",
+   "admin_enables_preview": false,
+   "browser_sign_in": true,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": 250,
+   "source_schema_examples": [
+    "<meta-ads-account-id>"
+   ],
+   "source_table_examples": [
+    "ad_insights",
+    "ads",
+    "campaigns",
+    "custom_report",
+    "demographics_age_report"
+   ],
+   "extra_pages": [
+    "concepts"
+   ],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/meta-ads"
+  },
+  {
+   "key": "microsoft-365",
+   "name": "Microsoft 365 Unified Audit Logs",
+   "line_of_business": "Operations",
+   "subcategory": "Security",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Microsoft 365 Unified Audit Logs from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "source_table"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/microsoft-365"
+  },
+  {
+   "key": "microsoft-entra-id",
+   "name": "Microsoft Entra ID",
+   "line_of_business": "Operations",
+   "subcategory": "Security",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Microsoft Entra ID from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "groups",
+    "signins",
+    "users"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/microsoft-entra-id"
+  },
+  {
+   "key": "monday-com",
+   "name": "Monday.com",
+   "line_of_business": "Productivity",
+   "subcategory": "Collaboration",
+   "category_source": "blog",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Monday.com from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "activity_logs",
+    "boards",
+    "users"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/monday-com"
+  },
+  {
+   "key": "netskope-logs",
+   "name": "Netskope Logs",
+   "line_of_business": "Operations",
+   "subcategory": "Security",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Netskope Logs from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [],
+   "source_table_examples": [],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/netskope-logs"
+  },
+  {
+   "key": "netsuite",
+   "name": "NetSuite",
+   "line_of_business": "Finance",
+   "subcategory": null,
+   "category_source": "ours",
+   "stage": "GA",
+   "stage_note": "",
+   "admin_enables_preview": false,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": 200,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "account",
+    "creditmemoapplyline",
+    "transaction"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/netsuite"
+  },
+  {
+   "key": "notion",
+   "name": "Notion",
+   "line_of_business": "Productivity",
+   "subcategory": "Enterprise knowledge",
+   "category_source": "blog",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. Workspace admins can control access to this feature from the Previews page by opting into the Notion connector preview. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": true,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "blocks",
+    "data_sources",
+    "pages"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/notion"
+  },
+  {
+   "key": "okta-system-logs",
+   "name": "Okta System Logs",
+   "line_of_business": "Operations",
+   "subcategory": "Security",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Okta System Logs from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "system_logs"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/okta-system-logs"
+  },
+  {
+   "key": "onedrive",
+   "name": "OneDrive",
+   "line_of_business": "Productivity",
+   "subcategory": "Enterprise knowledge",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. Workspace admins can control access to this feature from the Previews page by opting into the Lakeflow Connect for OneDrive For Business preview. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": true,
+   "preview_channel_in_docs": true,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [],
+   "source_table_examples": [],
+   "extra_pages": [
+    "source-setup-u2m",
+    "source-setup-u2m-databricks-managed"
+   ],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/onedrive"
+  },
+  {
+   "key": "openai",
+   "name": "OpenAI",
+   "line_of_business": "Productivity",
+   "subcategory": "AI",
+   "category_source": "blog",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for OpenAI from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "audit_logs",
+    "usage_completions",
+    "users"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/openai"
+  },
+  {
+   "key": "oracle-eloqua",
+   "name": "Oracle Eloqua",
+   "line_of_business": "Customer 360",
+   "subcategory": "Engagement",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Oracle Eloqua from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": true,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "campaign",
+    "contact",
+    "form_submission"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/oracle-eloqua"
+  },
+  {
+   "key": "outlook",
+   "name": "Outlook",
+   "line_of_business": "Productivity",
+   "subcategory": "Email",
+   "category_source": "blog",
+   "stage": "Beta",
+   "stage_note": "",
+   "admin_enables_preview": false,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": 1,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "email_messages"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/outlook-overview"
+  },
+  {
+   "key": "pagerduty",
+   "name": "PagerDuty",
+   "line_of_business": "Operations",
+   "subcategory": "IT",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for PagerDuty from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "audit_records",
+    "incidents",
+    "log_entries"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/pagerduty"
+  },
+  {
+   "key": "paypal",
+   "name": "PayPal",
+   "line_of_business": "Finance",
+   "subcategory": null,
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for PayPal from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "dispute",
+    "invoice",
+    "transaction"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/paypal"
+  },
+  {
+   "key": "pendo",
+   "name": "Pendo",
+   "line_of_business": "Customer 360",
+   "subcategory": "Experience",
+   "category_source": "blog",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Pendo from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "feature",
+    "guide",
+    "page",
+    "report"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/pendo-overview"
+  },
+  {
+   "key": "productboard",
+   "name": "Productboard",
+   "line_of_business": "Productivity",
+   "subcategory": "Collaboration",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Productboard from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "companies",
+    "features",
+    "notes"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/productboard"
+  },
+  {
+   "key": "quickbooks",
+   "name": "QuickBooks",
+   "line_of_business": "Finance",
+   "subcategory": null,
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for QuickBooks from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": true,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "customer",
+    "invoice",
+    "payment"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/quickbooks"
+  },
+  {
+   "key": "rabbitmq",
+   "name": "RabbitMQ",
+   "line_of_business": "Streaming",
+   "subcategory": "Message bus",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "",
+   "admin_enables_preview": false,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": true,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [],
+   "source_table_examples": [],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/rabbitmq"
+  },
+  {
+   "key": "reddit-ads",
+   "name": "Reddit Ads",
+   "line_of_business": "Customer 360",
+   "subcategory": "Acquisition",
+   "category_source": "blog",
+   "stage": "Beta",
+   "stage_note": "",
+   "admin_enables_preview": false,
+   "browser_sign_in": true,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "<ad-account-id>",
+    "<ad_account_id>",
+    "default"
+   ],
+   "source_table_examples": [
+    "ad_account",
+    "campaign_report",
+    "custom_report"
+   ],
+   "extra_pages": [
+    "concepts"
+   ],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/reddit-ads"
+  },
+  {
+   "key": "salesforce",
+   "name": "Salesforce",
+   "line_of_business": "Customer 360",
+   "subcategory": "Relationship",
+   "category_source": "blog",
+   "stage": "GA",
+   "stage_note": "",
+   "admin_enables_preview": false,
+   "browser_sign_in": true,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "objects"
+   ],
+   "source_table_examples": [
+    "Account",
+    "AccountPartner",
+    "AccountShare",
+    "Order"
+   ],
+   "extra_pages": [
+    "concepts",
+    "formula-fields"
+   ],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/salesforce-pipeline"
+  },
+  {
+   "key": "sendgrid",
+   "name": "SendGrid",
+   "line_of_business": "Customer 360",
+   "subcategory": "Engagement",
+   "category_source": "blog",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for SendGrid from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "parent_access_attempts",
+    "recent_access_attempts",
+    "subusers"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/sendgrid"
+  },
+  {
+   "key": "servicenow",
+   "name": "ServiceNow",
+   "line_of_business": "Operations",
+   "subcategory": "IT",
+   "category_source": "ours",
+   "stage": "GA",
+   "stage_note": "",
+   "admin_enables_preview": false,
+   "browser_sign_in": true,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": 250,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "incident",
+    "problem"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/servicenow"
+  },
+  {
+   "key": "sfmc",
+   "name": "Salesforce Marketing Cloud",
+   "line_of_business": "Customer 360",
+   "subcategory": "Engagement",
+   "category_source": "blog",
+   "stage": "Beta",
+   "stage_note": "",
+   "admin_enables_preview": false,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "dataextensions",
+    "default"
+   ],
+   "source_table_examples": [
+    "<external-key>",
+    "campaigns"
+   ],
+   "extra_pages": [
+    "concepts"
+   ],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/sfmc-overview"
+  },
+  {
+   "key": "sharepoint",
+   "name": "SharePoint",
+   "line_of_business": "Productivity",
+   "subcategory": "Enterprise knowledge",
+   "category_source": "blog",
+   "stage": "GA",
+   "stage_note": "",
+   "admin_enables_preview": false,
+   "browser_sign_in": true,
+   "preview_channel_in_docs": true,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [],
+   "source_table_examples": [],
+   "extra_pages": [
+    "rag",
+    "source-setup-m2m",
+    "source-setup-overview",
+    "source-setup-refresh-token",
+    "source-setup-u2m",
+    "source-setup-u2m-databricks-managed"
+   ],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/sharepoint"
+  },
+  {
+   "key": "shopify",
+   "name": "Shopify",
+   "line_of_business": "Customer 360",
+   "subcategory": "Relationship",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Shopify from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "customers",
+    "orders",
+    "products"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/shopify"
+  },
+  {
+   "key": "smartsheet",
+   "name": "Smartsheet",
+   "line_of_business": "Productivity",
+   "subcategory": "Collaboration",
+   "category_source": "blog",
+   "stage": "Beta",
+   "stage_note": "",
+   "admin_enables_preview": false,
+   "browser_sign_in": true,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": 250,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "3219847562038416",
+    "7483920174635241"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/smartsheet-overview"
+  },
+  {
+   "key": "square",
+   "name": "Square",
+   "line_of_business": "Finance",
+   "subcategory": null,
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Square from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "customers",
+    "orders",
+    "payments"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/square"
+  },
+  {
+   "key": "strac",
+   "name": "Strac",
+   "line_of_business": "Operations",
+   "subcategory": "Security",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Strac from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "audit_events"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/strac"
+  },
+  {
+   "key": "surveymonkey",
+   "name": "SurveyMonkey",
+   "line_of_business": "Customer 360",
+   "subcategory": "Experience",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for SurveyMonkey from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": true,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "contacts",
+    "survey_responses",
+    "surveys"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/surveymonkey"
+  },
+  {
+   "key": "tiktok-ads",
+   "name": "TikTok Ads",
+   "line_of_business": "Customer 360",
+   "subcategory": "Acquisition",
+   "category_source": "blog",
+   "stage": "Beta",
+   "stage_note": "",
+   "admin_enables_preview": false,
+   "browser_sign_in": true,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": 250,
+   "source_schema_examples": [
+    "<your-ad-account-id>"
+   ],
+   "source_table_examples": [
+    "ad_report_daily",
+    "custom_report"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/tiktok-ads"
+  },
+  {
+   "key": "veeva-vault",
+   "name": "Veeva Vault",
+   "line_of_business": "Productivity",
+   "subcategory": "Enterprise knowledge",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "",
+   "admin_enables_preview": false,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "account__v",
+    "opportunity__v"
+   ],
+   "extra_pages": [
+    "concepts"
+   ],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/veeva-vault"
+  },
+  {
+   "key": "verkada",
+   "name": "Verkada",
+   "line_of_business": "Operations",
+   "subcategory": "Security",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Verkada from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "audit_log",
+    "users"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/verkada"
+  },
+  {
+   "key": "vimeo",
+   "name": "Vimeo",
+   "line_of_business": "Operations",
+   "subcategory": "Security",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Vimeo from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "audit_logs",
+    "team_members",
+    "team_roles",
+    "teams"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/vimeo"
+  },
+  {
+   "key": "wiz-audit-logs",
+   "name": "Wiz Audit Logs",
+   "line_of_business": "Operations",
+   "subcategory": "Security",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Wiz Audit Logs from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [],
+   "source_table_examples": [],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/wiz-audit-logs"
+  },
+  {
+   "key": "workday-activity-logging",
+   "name": "Workday Activity Logging",
+   "line_of_business": "Operations",
+   "subcategory": "Security",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Workday Activity Logging from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "activity_logging"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/workday-activity-logging"
+  },
+  {
+   "key": "workday-hcm",
+   "name": "Workday HCM",
+   "line_of_business": "Operations",
+   "subcategory": "HR",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "",
+   "admin_enables_preview": false,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "payroll_result",
+    "workers"
+   ],
+   "extra_pages": [
+    "setup"
+   ],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/workday-hcm-overview"
+  },
+  {
+   "key": "workday-reports",
+   "name": "Workday Reports",
+   "line_of_business": "Operations",
+   "subcategory": "HR",
+   "category_source": "ours",
+   "stage": "GA",
+   "stage_note": "",
+   "admin_enables_preview": false,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": 250,
+   "source_schema_examples": [],
+   "source_table_examples": [],
+   "extra_pages": [
+    "incremental"
+   ],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/workday-reports"
+  },
+  {
+   "key": "workiva",
+   "name": "Workiva",
+   "line_of_business": "Finance",
+   "subcategory": null,
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. Workspace admins can control access to this feature from the Previews page by opting into the Lakeflow Connect for Workiva preview. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "activities",
+    "roles",
+    "users"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/workiva"
+  },
+  {
+   "key": "zendesk-support",
+   "name": "Zendesk Support connector overview",
+   "line_of_business": "Customer 360",
+   "subcategory": "Experience",
+   "category_source": "blog",
+   "stage": "GA",
+   "stage_note": "",
+   "admin_enables_preview": false,
+   "browser_sign_in": true,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": 250,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "tickets",
+    "users"
+   ],
+   "extra_pages": [
+    "concepts"
+   ],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/zendesk-support-overview"
+  },
+  {
+   "key": "zip",
+   "name": "Zip",
+   "line_of_business": "Finance",
+   "subcategory": null,
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Zip from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "invoices",
+    "purchase_orders",
+    "requests"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/zip"
+  },
+  {
+   "key": "zoho-books",
+   "name": "Zoho Books",
+   "line_of_business": "Finance",
+   "subcategory": null,
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Zoho Books from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "bills",
+    "contacts",
+    "invoices",
+    "journals"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/zoho-books"
+  },
+  {
+   "key": "zoho-crm",
+   "name": "Zoho CRM",
+   "line_of_business": "Customer 360",
+   "subcategory": "Relationship",
+   "category_source": "ours",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Zoho CRM from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "contacts",
+    "deals",
+    "leads"
+   ],
+   "extra_pages": [],
+   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/zoho-crm"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Databricks Lakeflow Connect SaaS"
+  short_description: "Build Lakeflow Connect managed ingestion pipelines from SaaS applications into Unity Catalog: Customer 360 (Salesforce, HubSpot, Dynamics 365, Marketo, Salesforce Marketing Cloud, Google Ads, Meta..."
+  icon_small: "./assets/databricks.svg"
+  icon_large: "./assets/databricks.png"
+  brand_color: "#FF3621"
+  default_prompt: "Use $databricks-lakeflow-connect-saas for build lakeflow connect managed ingestion pipelines from saas applications into unity catalog: customer 360 (salesforce, hubspot, dynamics 365, marketo, salesforce marketing cloud, google ads, meta."
