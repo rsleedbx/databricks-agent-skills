@@ -56,6 +56,7 @@ CATEGORIES = {
     ("Streaming", "Message bus", "ours"): "kafka rabbitmq",
 }
 STAGES = ("Private Preview", "Public Preview", "Beta", "Preview")
+FAILED = []  # URLs that couldn't be fetched; build() writes nothing if any
 
 
 def category_of(key):
@@ -73,7 +74,8 @@ def fetch(url):
                 return r.read().decode("utf-8", "ignore")
         except Exception as e:  # noqa: BLE001 - retried, then reported
             if attempt == 2:
-                print(f"warning: {url}: {e}", file=sys.stderr)
+                print(f"error: {url}: {e}", file=sys.stderr)
+                FAILED.append(url)
     return ""
 
 
@@ -113,7 +115,7 @@ def one(key, slugs):
         "stage_note": stage_note,
         "admin_enables_preview": any(re.search(r"(?i)from the Previews page", t) for t in (overview, conn, pipe)),
         "browser_sign_in": bool(re.search(r"(?i)\bsign in with\b", conn)),
-        "preview_channel_in_docs": bool(re.search(r"PREVIEW", pipe)),
+        "preview_channel_in_docs": bool(re.search(r'channel"?\s*[:=]\s*"?PREVIEW', pipe)),
         "max_tables_per_pipeline": int(m.group(1)) if (m := re.search(
             r"Maximum number of tables per pipeline[\s|]*(\d+)", overview)) else None,
         "source_schema_examples": schemas,
@@ -135,6 +137,9 @@ def build():
         sys.exit("error: no connectors found in the sitemap; the docs layout may have changed")
     with ThreadPoolExecutor(8) as ex:
         rows = list(ex.map(lambda k: one(k, slugs), keys))
+    if FAILED:
+        # A missing page reads as "no banner", i.e. GA with no flags: keep the old catalog instead.
+        sys.exit(f"error: {len(FAILED)} page(s) failed to load; {CATALOG.name} not changed. Rerun build.")
     missing = [r["key"] for r in rows if not r["line_of_business"]]
     data = {"source": SITEMAP, "category_sources": [BLOG_C360, BLOG_PROD], "connectors": rows}
     CATALOG.write_text(json.dumps(data, indent=1) + "\n")

@@ -72,7 +72,7 @@ Minimal pipeline:
 - `connection_name` is the UC connection's name, not its ID.
 - `objects[].table` per table, or `objects[].schema` for every table of a source schema.
 - `connector_options.<connector>_options` carries connector settings (lookback windows, report levels, URLs) on a table or schema.
-- `channel: PREVIEW` only where the connector's docs set it (`preview_channel_in_docs`); otherwise omit `channel`.
+- `channel: PREVIEW` only where the connector's docs examples set it (`preview_channel_in_docs`); otherwise omit `channel`. For SharePoint, Google Drive and OneDrive the docs set it in every example.
 
 ## Rules
 
