@@ -20,7 +20,7 @@ Managed connectors that pull from SaaS applications into Unity Catalog tables on
 | An app or device that pushes events | **databricks-zerobus-ingest** |
 | Files on cloud object storage | Auto Loader, **databricks-pipelines** |
 
-## Find the connector first
+## Quick Start
 
 Don't work from memory: names, stages and options change often. The catalog lists every SaaS connector in the docs with its category, release stage, sign-in and preview flags, example `source_schema` values and docs pages:
 
@@ -30,7 +30,7 @@ python3 scripts/sources.py list --category "Customer 360"
 python3 scripts/sources.py categories
 ```
 
-The paths are relative to this skill's folder; the script finds its catalog from any directory. Then read the connector's `-reference` page before naming any source table, and its `-limits` page before sizing. If the connector isn't in the catalog, check the [connector list](https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/) and say it isn't covered rather than guessing.
+The paths are relative to this skill's folder; the script finds its catalog from any directory. Then read the connector's `-reference` page before naming any source table, and its `-limits` page before sizing. If the connector isn't in the catalog, check the [connector list](https://docs.databricks.com/ingestion/lakeflow-connect/) and say it isn't covered rather than guessing.
 
 | Line of business | Subcategories | Read |
 |---|---|---|
@@ -42,7 +42,7 @@ The paths are relative to this skill's folder; the script finds its catalog from
 
 Each file has the connectors whose docs add something to the steps below; the others follow the steps as written.
 
-## Steps
+## Workflow
 
 Ask for every missing input in one message (connector, objects, destination catalog and schema, schedule), list what you'll create, and wait for one "yes".
 
@@ -74,7 +74,7 @@ Minimal pipeline:
 - `connector_options.<connector>_options` carries connector settings (lookback windows, report levels, URLs) on a table or schema.
 - `channel: PREVIEW` only where the connector's docs examples set it (`preview_channel_in_docs`); otherwise omit `channel`. For SharePoint, Google Drive and OneDrive the docs set it in every example.
 
-## Rules
+## Important
 
 - **An ingestion pipeline has `ingestion_definition`, never `libraries`.** `libraries` is for a pipeline that runs your code.
 - **`CREATE TABLE ... FROM CONNECTION` is Lakehouse Federation**, not an ingestion pipeline.
@@ -82,11 +82,11 @@ Minimal pipeline:
 - **Raw landing tables.** The connector writes source-shaped tables; build transformations downstream with **databricks-pipelines**.
 - **Billing** is compute (DBUs), no per-row fee: [pricing](https://www.databricks.com/product/pricing/lakeflow-connect).
 
-## Refreshing the catalog
+## Reference Files
 
-`python3 scripts/sources.py build` rebuilds `references/sources.json` from the public docs sitemap and pages (about 3 s). A connector with no category prints at the end: add it to `CATEGORIES` in the script.
+`python3 scripts/sources.py build` rebuilds `scripts/sources.json` from the public docs sitemap and pages (about 3 s). A connector with no category prints at the end: add it to `CATEGORIES` in the script.
 
-## Related skills
+## Related Skills
 
 - **databricks-lakeflow-connect**: database connectors (CDC, gateway, query-based).
 - **databricks-zerobus-ingest**: push-based ingestion.

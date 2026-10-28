@@ -1,6 +1,6 @@
 # Productivity connectors
 
-Collaboration, Enterprise knowledge, Email and AI, as grouped in [Unify your productivity and AI data with Lakeflow Connect](https://www.databricks.com/blog/unify-your-productivity-and-ai-data-lakeflow-connect). `python3 scripts/sources.py list --category Productivity` lists them with their stage. Docs pages are `https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/<key>-<page>`.
+Collaboration, Enterprise knowledge, Email and AI, as grouped in [Unify your productivity and AI data with Lakeflow Connect](https://www.databricks.com/blog/unify-your-productivity-and-ai-data-lakeflow-connect). `python3 scripts/sources.py list --category Productivity` lists them with their stage. Docs pages are `https://docs.databricks.com/ingestion/lakeflow-connect/<key>-<page>`.
 
 Only connectors whose docs change the steps in SKILL.md are below.
 

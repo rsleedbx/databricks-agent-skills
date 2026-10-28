@@ -297,9 +297,9 @@
         "references/finance.md",
         "references/operations.md",
         "references/productivity.md",
-        "references/sources.json",
         "references/streaming.md",
         "references/troubleshooting.md",
+        "scripts/sources.json",
         "scripts/sources.py"
       ],
       "repo_dir": "skills",

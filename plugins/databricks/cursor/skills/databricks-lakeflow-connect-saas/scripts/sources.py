@@ -3,9 +3,9 @@
   sources.py show <connector>          # one connector: stage, auth hints, source_schema, docs pages
   sources.py list [--category <name>]  # every connector, or one line of business / subcategory
   sources.py categories                # the categories and their connectors
-  sources.py build                     # rebuild references/sources.json from the live docs
+  sources.py build                     # rebuild sources.json (next to this script) from the live docs
 
-The catalog is references/sources.json next to this script's skill. `build` reads only public pages on
+The catalog is sources.json next to this script. `build` reads only public pages on
 docs.databricks.com (the sitemap, then each connector's overview, connection and pipeline pages); the
 category of each connector is kept from CATEGORIES below.
 """
@@ -20,7 +20,8 @@ from pathlib import Path
 
 DOCS = "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/"
 SITEMAP = "https://docs.databricks.com/aws/en/sitemap.xml"
-CATALOG = Path(__file__).resolve().parent.parent / "references" / "sources.json"
+LINK = "https://docs.databricks.com/ingestion/lakeflow-connect/"  # cloud-neutral, for the catalog and output
+CATALOG = Path(__file__).resolve().parent / "sources.json"
 BLOG_C360 = "https://www.databricks.com/blog/unify-your-marketing-data-lakeflow-connect"
 BLOG_PROD = "https://www.databricks.com/blog/unify-your-productivity-and-ai-data-lakeflow-connect"
 
@@ -121,7 +122,7 @@ def one(key, slugs):
         "source_schema_examples": schemas,
         "source_table_examples": tables,
         "extra_pages": [p for p in pages if p not in STANDARD_PAGES],
-        "docs": DOCS + base,
+        "docs": LINK + base,
     }
 
 
@@ -167,7 +168,7 @@ def show(name):
     for r in hits:
         print(json.dumps(r, indent=1))
         k = r["key"]
-        print("pages:", " ".join(DOCS + f"{k}-{p}" for p in ("source-setup", "connection", "pipeline", "reference", "limits")))
+        print("pages:", " ".join(LINK + f"{k}-{p}" for p in ("source-setup", "connection", "pipeline", "reference", "limits")))
 
 
 def listing(category):

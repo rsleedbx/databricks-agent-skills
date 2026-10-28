@@ -1,6 +1,6 @@
 # Customer 360 connectors
 
-Acquisition, Engagement, Relationship and Experience, as grouped in [Unify your marketing data with Lakeflow Connect](https://www.databricks.com/blog/unify-your-marketing-data-lakeflow-connect). `python3 scripts/sources.py list --category "Customer 360"` lists them with their stage. Docs pages are `https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/<key>-<page>`.
+Acquisition, Engagement, Relationship and Experience, as grouped in [Unify your marketing data with Lakeflow Connect](https://www.databricks.com/blog/unify-your-marketing-data-lakeflow-connect). `python3 scripts/sources.py list --category "Customer 360"` lists them with their stage. Docs pages are `https://docs.databricks.com/ingestion/lakeflow-connect/<key>-<page>`.
 
 Only connectors whose docs change the steps in SKILL.md are below.
 
@@ -46,7 +46,7 @@ Only connectors whose docs change the steps in SKILL.md are below.
 
 - **Auth:** OAuth (browser sign-in in Catalog Explorer) or mutual TLS (mTLS). If Salesforce rotates or revokes the refresh token, update the connection. **Is sandbox** doesn't apply to mTLS connections. A sandbox org needs its own connection.
 - **250 tables per pipeline.** Split larger sets by object family.
-- **Formula fields** are re-read in full on every update by default, because Salesforce doesn't move the cursor when a formula's value changes. Turn on [incremental formula field ingestion](https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/salesforce-formula-fields) (Beta) to avoid it, within its limits.
+- **Formula fields** are re-read in full on every update by default, because Salesforce doesn't move the cursor when a formula's value changes. Turn on [incremental formula field ingestion](https://docs.databricks.com/ingestion/lakeflow-connect/salesforce-formula-fields) (Beta) to avoid it, within its limits.
 - A source column type change needs a full refresh of that table.
 
 ## Microsoft Dynamics 365

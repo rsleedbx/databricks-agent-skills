@@ -1,6 +1,6 @@
 # Operations connectors
 
-IT, Security and HR. This grouping is this skill's own (the blog series names Operations as a line of business). `python3 scripts/sources.py list --category Operations` lists them with their stage. Docs pages are `https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/<key>-<page>`.
+IT, Security and HR. This grouping is this skill's own (the blog series names Operations as a line of business). `python3 scripts/sources.py list --category Operations` lists them with their stage. Docs pages are `https://docs.databricks.com/ingestion/lakeflow-connect/<key>-<page>`.
 
 Only connectors whose docs change the steps in SKILL.md are below.
 
@@ -13,7 +13,7 @@ Only connectors whose docs change the steps in SKILL.md are below.
 
 - Ingests **Workday custom reports** (Report-as-a-Service); each source table is a report, configured in Workday first. For standard HCM objects use Workday HCM.
 - Auth: OAuth refresh token or basic authentication, per the source-setup page.
-- **Snapshot by default:** each update reads the whole report. [Incremental ingestion](https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/workday-reports-incremental) (Beta) needs a date cursor column (`sequence_by`) and report prompts on that column, named by the Workday admin. The first update loads from `Date_Start` to today; later updates start from the highest cursor value seen.
+- **Snapshot by default:** each update reads the whole report. [Incremental ingestion](https://docs.databricks.com/ingestion/lakeflow-connect/workday-reports-incremental) (Beta) needs a date cursor column (`sequence_by`) and report prompts on that column, named by the Workday admin. The first update loads from `Date_Start` to today; later updates start from the highest cursor value seen.
 
 ## Workday HCM (Beta)
 

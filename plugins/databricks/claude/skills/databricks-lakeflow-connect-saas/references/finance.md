@@ -1,6 +1,6 @@
 # Finance connectors
 
-This grouping is this skill's own (the blog series names Finance as a line of business). `python3 scripts/sources.py list --category Finance` lists them with their stage. Docs pages are `https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/<key>-<page>`.
+This grouping is this skill's own (the blog series names Finance as a line of business). `python3 scripts/sources.py list --category Finance` lists them with their stage. Docs pages are `https://docs.databricks.com/ingestion/lakeflow-connect/<key>-<page>`.
 
 Only connectors whose docs change the steps in SKILL.md are below.
 

@@ -26,7 +26,7 @@
     "sign_in_attempts"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/1password-event-logs"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/1password-event-logs"
   },
   {
    "key": "aha",
@@ -43,7 +43,7 @@
    "source_schema_examples": [],
    "source_table_examples": [],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/aha"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/aha"
   },
   {
    "key": "akamai-waf",
@@ -64,7 +64,7 @@
     "akamai_waf_events"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/akamai-waf"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/akamai-waf"
   },
   {
    "key": "amplitude",
@@ -88,7 +88,7 @@
     "events_list"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/amplitude-overview"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/amplitude-overview"
   },
   {
    "key": "anaplan",
@@ -110,7 +110,7 @@
     "users"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/anaplan"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/anaplan"
   },
   {
    "key": "anthropic",
@@ -134,7 +134,7 @@
     "users"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/anthropic"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/anthropic"
   },
   {
    "key": "anysphere-audit-logs",
@@ -155,7 +155,7 @@
     "audit_logs"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/anysphere-audit-logs"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/anysphere-audit-logs"
   },
   {
    "key": "anysphere-organization",
@@ -178,7 +178,7 @@
     "organization_members"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/anysphere-organization"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/anysphere-organization"
   },
   {
    "key": "asana",
@@ -201,7 +201,7 @@
     "users"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/asana"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/asana"
   },
   {
    "key": "atlassian-audit-logs",
@@ -222,7 +222,7 @@
     "audit_logs"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/atlassian-audit-logs"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/atlassian-audit-logs"
   },
   {
    "key": "azure-devops",
@@ -246,7 +246,7 @@
     "work_items"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/azure-devops"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/azure-devops"
   },
   {
    "key": "box-audit-logs",
@@ -267,7 +267,7 @@
     "event_logs"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/box-audit-logs"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/box-audit-logs"
   },
   {
    "key": "celigo",
@@ -288,7 +288,7 @@
     "audit_logs"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/celigo"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/celigo"
   },
   {
    "key": "confluence",
@@ -310,7 +310,7 @@
     "pages"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/confluence"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/confluence"
   },
   {
    "key": "cribl",
@@ -333,7 +333,7 @@
     "worker_groups"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/cribl"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/cribl"
   },
   {
    "key": "crowdstrike-falcon-event-stream",
@@ -354,7 +354,7 @@
     "events"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/crowdstrike-falcon-event-stream"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/crowdstrike-falcon-event-stream"
   },
   {
    "key": "d365",
@@ -376,7 +376,7 @@
    "extra_pages": [
     "parquet-source-setup"
    ],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/d365"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/d365"
   },
   {
    "key": "github",
@@ -398,7 +398,7 @@
     "repositories"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/github-overview"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/github-overview"
   },
   {
    "key": "gitlab",
@@ -422,7 +422,7 @@
     "projects"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/gitlab"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/gitlab"
   },
   {
    "key": "glean",
@@ -444,7 +444,7 @@
     "shortcuts"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/glean"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/glean"
   },
   {
    "key": "gmail",
@@ -466,7 +466,7 @@
     "messages"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/gmail"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/gmail"
   },
   {
    "key": "google-ads",
@@ -493,7 +493,7 @@
    "extra_pages": [
     "concepts"
    ],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/google-ads"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/google-ads"
   },
   {
    "key": "google-analytics",
@@ -517,7 +517,7 @@
    "extra_pages": [
     "concepts"
    ],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/google-analytics"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/google-analytics"
   },
   {
    "key": "google-analytics-aggregated",
@@ -540,7 +540,7 @@
     "website_overview"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/google-analytics-aggregated"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/google-analytics-aggregated"
   },
   {
    "key": "google-drive",
@@ -561,7 +561,7 @@
     "source-setup-u2m",
     "source-setup-u2m-databricks-managed"
    ],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/google-drive"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/google-drive"
   },
   {
    "key": "google-search-console",
@@ -584,7 +584,7 @@
     "sites"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/google-search-console"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/google-search-console"
   },
   {
    "key": "google-workspace",
@@ -606,7 +606,7 @@
     "login"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/google-workspace"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/google-workspace"
   },
   {
    "key": "hubspot",
@@ -628,7 +628,7 @@
     "marketing_emails"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/hubspot-overview"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/hubspot-overview"
   },
   {
    "key": "jira",
@@ -650,7 +650,7 @@
     "projects"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/jira"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/jira"
   },
   {
    "key": "kafka",
@@ -669,7 +669,7 @@
     "N"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/kafka"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/kafka"
   },
   {
    "key": "linkedin-ads",
@@ -699,7 +699,7 @@
    "extra_pages": [
     "concepts"
    ],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/linkedin-ads"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/linkedin-ads"
   },
   {
    "key": "marketo",
@@ -721,7 +721,7 @@
     "leads"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/marketo"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/marketo"
   },
   {
    "key": "meta-ads",
@@ -748,7 +748,7 @@
    "extra_pages": [
     "concepts"
    ],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/meta-ads"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/meta-ads"
   },
   {
    "key": "microsoft-365",
@@ -769,7 +769,7 @@
     "source_table"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/microsoft-365"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/microsoft-365"
   },
   {
    "key": "microsoft-entra-id",
@@ -792,7 +792,7 @@
     "users"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/microsoft-entra-id"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/microsoft-entra-id"
   },
   {
    "key": "monday-com",
@@ -815,7 +815,7 @@
     "users"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/monday-com"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/monday-com"
   },
   {
    "key": "netskope-logs",
@@ -832,7 +832,7 @@
    "source_schema_examples": [],
    "source_table_examples": [],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/netskope-logs"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/netskope-logs"
   },
   {
    "key": "netsuite",
@@ -855,7 +855,7 @@
     "transaction"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/netsuite"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/netsuite"
   },
   {
    "key": "notion",
@@ -878,7 +878,7 @@
     "pages"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/notion"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/notion"
   },
   {
    "key": "okta-system-logs",
@@ -899,7 +899,7 @@
     "system_logs"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/okta-system-logs"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/okta-system-logs"
   },
   {
    "key": "onedrive",
@@ -919,7 +919,7 @@
     "source-setup-u2m",
     "source-setup-u2m-databricks-managed"
    ],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/onedrive"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/onedrive"
   },
   {
    "key": "openai",
@@ -942,7 +942,7 @@
     "users"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/openai"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/openai"
   },
   {
    "key": "oracle-eloqua",
@@ -965,7 +965,7 @@
     "form_submission"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/oracle-eloqua"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/oracle-eloqua"
   },
   {
    "key": "outlook",
@@ -986,7 +986,7 @@
     "email_messages"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/outlook-overview"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/outlook-overview"
   },
   {
    "key": "pagerduty",
@@ -1009,7 +1009,7 @@
     "log_entries"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/pagerduty"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/pagerduty"
   },
   {
    "key": "paypal",
@@ -1032,7 +1032,7 @@
     "transaction"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/paypal"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/paypal"
   },
   {
    "key": "pendo",
@@ -1056,7 +1056,7 @@
     "report"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/pendo-overview"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/pendo-overview"
   },
   {
    "key": "productboard",
@@ -1079,7 +1079,7 @@
     "notes"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/productboard"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/productboard"
   },
   {
    "key": "quickbooks",
@@ -1102,7 +1102,7 @@
     "payment"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/quickbooks"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/quickbooks"
   },
   {
    "key": "rabbitmq",
@@ -1119,7 +1119,7 @@
    "source_schema_examples": [],
    "source_table_examples": [],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/rabbitmq"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/rabbitmq"
   },
   {
    "key": "reddit-ads",
@@ -1146,7 +1146,7 @@
    "extra_pages": [
     "concepts"
    ],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/reddit-ads"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/reddit-ads"
   },
   {
    "key": "salesforce",
@@ -1173,7 +1173,7 @@
     "concepts",
     "formula-fields"
    ],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/salesforce-pipeline"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/salesforce-pipeline"
   },
   {
    "key": "sendgrid",
@@ -1196,7 +1196,7 @@
     "subusers"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/sendgrid"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/sendgrid"
   },
   {
    "key": "servicenow",
@@ -1218,7 +1218,7 @@
     "problem"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/servicenow"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/servicenow"
   },
   {
    "key": "sfmc",
@@ -1243,7 +1243,7 @@
    "extra_pages": [
     "concepts"
    ],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/sfmc-overview"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/sfmc-overview"
   },
   {
    "key": "sharepoint",
@@ -1267,7 +1267,7 @@
     "source-setup-u2m",
     "source-setup-u2m-databricks-managed"
    ],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/sharepoint"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/sharepoint"
   },
   {
    "key": "shopify",
@@ -1290,7 +1290,7 @@
     "products"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/shopify"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/shopify"
   },
   {
    "key": "smartsheet",
@@ -1312,7 +1312,7 @@
     "7483920174635241"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/smartsheet-overview"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/smartsheet-overview"
   },
   {
    "key": "square",
@@ -1335,7 +1335,7 @@
     "payments"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/square"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/square"
   },
   {
    "key": "strac",
@@ -1356,7 +1356,7 @@
     "audit_events"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/strac"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/strac"
   },
   {
    "key": "surveymonkey",
@@ -1379,7 +1379,7 @@
     "surveys"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/surveymonkey"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/surveymonkey"
   },
   {
    "key": "tiktok-ads",
@@ -1401,7 +1401,7 @@
     "custom_report"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/tiktok-ads"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/tiktok-ads"
   },
   {
    "key": "veeva-vault",
@@ -1425,7 +1425,7 @@
    "extra_pages": [
     "concepts"
    ],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/veeva-vault"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/veeva-vault"
   },
   {
    "key": "verkada",
@@ -1447,7 +1447,7 @@
     "users"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/verkada"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/verkada"
   },
   {
    "key": "vimeo",
@@ -1471,7 +1471,7 @@
     "teams"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/vimeo"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/vimeo"
   },
   {
    "key": "wiz-audit-logs",
@@ -1488,7 +1488,7 @@
    "source_schema_examples": [],
    "source_table_examples": [],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/wiz-audit-logs"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/wiz-audit-logs"
   },
   {
    "key": "workday-activity-logging",
@@ -1509,7 +1509,7 @@
     "activity_logging"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/workday-activity-logging"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/workday-activity-logging"
   },
   {
    "key": "workday-hcm",
@@ -1533,7 +1533,7 @@
    "extra_pages": [
     "setup"
    ],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/workday-hcm-overview"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/workday-hcm-overview"
   },
   {
    "key": "workday-reports",
@@ -1552,7 +1552,7 @@
    "extra_pages": [
     "incremental"
    ],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/workday-reports"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/workday-reports"
   },
   {
    "key": "workiva",
@@ -1575,7 +1575,7 @@
     "users"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/workiva"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/workiva"
   },
   {
    "key": "zendesk-support",
@@ -1599,7 +1599,7 @@
    "extra_pages": [
     "concepts"
    ],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/zendesk-support-overview"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/zendesk-support-overview"
   },
   {
    "key": "zip",
@@ -1622,7 +1622,7 @@
     "requests"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/zip"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/zip"
   },
   {
    "key": "zoho-books",
@@ -1646,7 +1646,7 @@
     "journals"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/zoho-books"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/zoho-books"
   },
   {
    "key": "zoho-crm",
@@ -1669,7 +1669,7 @@
     "leads"
    ],
    "extra_pages": [],
-   "docs": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/zoho-crm"
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/zoho-crm"
   }
  ]
 }
