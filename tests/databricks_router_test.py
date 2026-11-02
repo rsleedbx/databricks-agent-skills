@@ -56,6 +56,16 @@ class CheckPromptTest(unittest.TestCase):
         self.assertSkips("convert this Jenkinsfile to a declarative pipeline")
         self.assertSkips("write a jenkins declarative pipeline for the CI build")
 
+    def test_lakeflow_connect_routes(self):
+        # Database and SaaS connector prompts, for the two Lakeflow Connect skills.
+        for p in [
+            "set up lakeflow connect for sharepoint",
+            "replicate postgres tables with lakeflow connect",
+            "ingest Salesforce into Unity Catalog",
+            "CDC from SQL Server into Databricks",
+        ]:
+            self.assertRoutes(p)
+
     def test_new_ambiguous_terms(self):
         self.assertRoutes("create a serverless sql warehouse")
         self.assertRoutes("set up auto loader for streaming ingestion")

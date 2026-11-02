@@ -1,6 +1,6 @@
-# Streaming connectors: Kafka, RabbitMQ (Beta)
+# Streaming connectors: Kafka, RabbitMQ
 
-Managed pull from a message bus into streaming tables. To read Kafka with full control, use Structured Streaming instead (**databricks-spark-structured-streaming**); for producers that push, **databricks-zerobus-ingest**.
+Managed pull from a message bus into streaming tables. To read Kafka with full control, use Structured Streaming instead (**databricks-spark-structured-streaming**); for producers that push, **databricks-zerobus-ingest**. Sources with no managed connector (Amazon Kinesis, Google Pub/Sub, Apache Pulsar) stream with Structured Streaming or Lakeflow pipelines ([streaming connectors](https://docs.databricks.com/ingestion/lakeflow-connect/streaming-overview)).
 
 How they differ from the SaaS steps in SKILL.md:
 
@@ -20,7 +20,7 @@ resources:
       continuous: true
       channel: PREVIEW
       catalog: main
-      target: kafka_ingest
+      schema: kafka_ingest
       ingestion_definition:
         connection_name: <kafka-connection>
         objects:

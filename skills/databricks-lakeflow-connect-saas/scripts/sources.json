@@ -8,9 +8,9 @@
   {
    "key": "1password-event-logs",
    "name": "1Password Event Logs",
-   "line_of_business": "Operations",
-   "subcategory": "Security",
-   "category_source": "ours",
+   "line_of_business": "Other",
+   "subcategory": null,
+   "category_source": "none",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for 1Password Event Logs from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -26,6 +26,17 @@
     "sign_in_attempts"
    ],
    "extra_pages": [],
+   "pages": [
+    "1password-event-logs",
+    "1password-event-logs-source-setup",
+    "1password-event-logs-connection",
+    "1password-event-logs-pipeline",
+    "1password-event-logs-reference",
+    "1password-event-logs-limits",
+    "1password-event-logs-faq",
+    "1password-event-logs-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#security-and-audit-log-connectors",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/1password-event-logs"
   },
   {
@@ -43,14 +54,25 @@
    "source_schema_examples": [],
    "source_table_examples": [],
    "extra_pages": [],
+   "pages": [
+    "aha",
+    "aha-source-setup",
+    "aha-connection",
+    "aha-pipeline",
+    "aha-reference",
+    "aha-limits",
+    "aha-faq",
+    "aha-troubleshoot"
+   ],
+   "notes": null,
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/aha"
   },
   {
    "key": "akamai-waf",
    "name": "Akamai WAF",
-   "line_of_business": "Operations",
-   "subcategory": "Security",
-   "category_source": "ours",
+   "line_of_business": "Other",
+   "subcategory": null,
+   "category_source": "none",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Akamai WAF from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -64,6 +86,17 @@
     "akamai_waf_events"
    ],
    "extra_pages": [],
+   "pages": [
+    "akamai-waf",
+    "akamai-waf-source-setup",
+    "akamai-waf-connection",
+    "akamai-waf-pipeline",
+    "akamai-waf-reference",
+    "akamai-waf-limits",
+    "akamai-waf-faq",
+    "akamai-waf-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#security-and-audit-log-connectors",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/akamai-waf"
   },
   {
@@ -88,6 +121,17 @@
     "events_list"
    ],
    "extra_pages": [],
+   "pages": [
+    "amplitude-overview",
+    "amplitude-source-setup",
+    "amplitude-connection",
+    "amplitude-pipeline",
+    "amplitude-reference",
+    "amplitude-limits",
+    "amplitude-faq",
+    "amplitude-troubleshoot"
+   ],
+   "notes": null,
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/amplitude-overview"
   },
   {
@@ -95,7 +139,7 @@
    "name": "Anaplan",
    "line_of_business": "Finance",
    "subcategory": null,
-   "category_source": "ours",
+   "category_source": "series",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. Workspace admins can control access to this feature from the Previews page by opting into the Anaplan connector preview. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -110,6 +154,17 @@
     "users"
    ],
    "extra_pages": [],
+   "pages": [
+    "anaplan",
+    "anaplan-source-setup",
+    "anaplan-connection",
+    "anaplan-pipeline",
+    "anaplan-reference",
+    "anaplan-limits",
+    "anaplan-faq",
+    "anaplan-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#anaplan",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/anaplan"
   },
   {
@@ -134,6 +189,17 @@
     "users"
    ],
    "extra_pages": [],
+   "pages": [
+    "anthropic",
+    "anthropic-source-setup",
+    "anthropic-connection",
+    "anthropic-pipeline",
+    "anthropic-reference",
+    "anthropic-limits",
+    "anthropic-faq",
+    "anthropic-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#anthropic",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/anthropic"
   },
   {
@@ -141,7 +207,7 @@
    "name": "Anysphere Audit Logs",
    "line_of_business": "Operations",
    "subcategory": "Security",
-   "category_source": "ours",
+   "category_source": "series",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Anysphere Audit Logs from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -155,6 +221,17 @@
     "audit_logs"
    ],
    "extra_pages": [],
+   "pages": [
+    "anysphere-audit-logs",
+    "anysphere-audit-logs-source-setup",
+    "anysphere-audit-logs-connection",
+    "anysphere-audit-logs-pipeline",
+    "anysphere-audit-logs-reference",
+    "anysphere-audit-logs-limits",
+    "anysphere-audit-logs-faq",
+    "anysphere-audit-logs-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#security-and-audit-log-connectors",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/anysphere-audit-logs"
   },
   {
@@ -162,7 +239,7 @@
    "name": "Anysphere Organization",
    "line_of_business": "Operations",
    "subcategory": "Security",
-   "category_source": "ours",
+   "category_source": "series",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. Workspace admins can control access to this feature from the Previews page by opting into the Lakeflow Connect for Anysphere Org preview. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -178,14 +255,25 @@
     "organization_members"
    ],
    "extra_pages": [],
+   "pages": [
+    "anysphere-organization",
+    "anysphere-organization-source-setup",
+    "anysphere-organization-connection",
+    "anysphere-organization-pipeline",
+    "anysphere-organization-reference",
+    "anysphere-organization-limits",
+    "anysphere-organization-faq",
+    "anysphere-organization-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#security-and-audit-log-connectors",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/anysphere-organization"
   },
   {
    "key": "asana",
    "name": "Asana",
-   "line_of_business": "Productivity",
-   "subcategory": "Collaboration",
-   "category_source": "ours",
+   "line_of_business": "Other",
+   "subcategory": null,
+   "category_source": "none",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Asana from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -201,6 +289,17 @@
     "users"
    ],
    "extra_pages": [],
+   "pages": [
+    "asana",
+    "asana-source-setup",
+    "asana-connection",
+    "asana-pipeline",
+    "asana-reference",
+    "asana-limits",
+    "asana-faq",
+    "asana-troubleshoot"
+   ],
+   "notes": null,
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/asana"
   },
   {
@@ -208,7 +307,7 @@
    "name": "Atlassian Audit Logs",
    "line_of_business": "Operations",
    "subcategory": "Security",
-   "category_source": "ours",
+   "category_source": "series",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Atlassian Audit Logs from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -222,14 +321,25 @@
     "audit_logs"
    ],
    "extra_pages": [],
+   "pages": [
+    "atlassian-audit-logs",
+    "atlassian-audit-logs-source-setup",
+    "atlassian-audit-logs-connection",
+    "atlassian-audit-logs-pipeline",
+    "atlassian-audit-logs-reference",
+    "atlassian-audit-logs-limits",
+    "atlassian-audit-logs-faq",
+    "atlassian-audit-logs-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#security-and-audit-log-connectors",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/atlassian-audit-logs"
   },
   {
    "key": "azure-devops",
    "name": "Azure DevOps",
-   "line_of_business": "Productivity",
-   "subcategory": "Collaboration",
-   "category_source": "ours",
+   "line_of_business": "Other",
+   "subcategory": null,
+   "category_source": "none",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Azure DevOps from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -246,14 +356,25 @@
     "work_items"
    ],
    "extra_pages": [],
+   "pages": [
+    "azure-devops",
+    "azure-devops-source-setup",
+    "azure-devops-connection",
+    "azure-devops-pipeline",
+    "azure-devops-reference",
+    "azure-devops-limits",
+    "azure-devops-faq",
+    "azure-devops-troubleshoot"
+   ],
+   "notes": null,
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/azure-devops"
   },
   {
    "key": "box-audit-logs",
    "name": "Box Audit Logs",
-   "line_of_business": "Operations",
-   "subcategory": "Security",
-   "category_source": "ours",
+   "line_of_business": "Other",
+   "subcategory": null,
+   "category_source": "none",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Box Audit Logs from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -267,6 +388,17 @@
     "event_logs"
    ],
    "extra_pages": [],
+   "pages": [
+    "box-audit-logs",
+    "box-audit-logs-source-setup",
+    "box-audit-logs-connection",
+    "box-audit-logs-pipeline",
+    "box-audit-logs-reference",
+    "box-audit-logs-limits",
+    "box-audit-logs-faq",
+    "box-audit-logs-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#security-and-audit-log-connectors",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/box-audit-logs"
   },
   {
@@ -274,7 +406,7 @@
    "name": "Celigo",
    "line_of_business": "Operations",
    "subcategory": "IT",
-   "category_source": "ours",
+   "category_source": "series",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Celigo from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -288,6 +420,17 @@
     "audit_logs"
    ],
    "extra_pages": [],
+   "pages": [
+    "celigo",
+    "celigo-source-setup",
+    "celigo-connection",
+    "celigo-pipeline",
+    "celigo-reference",
+    "celigo-limits",
+    "celigo-faq",
+    "celigo-troubleshoot"
+   ],
+   "notes": null,
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/celigo"
   },
   {
@@ -310,14 +453,25 @@
     "pages"
    ],
    "extra_pages": [],
+   "pages": [
+    "confluence",
+    "confluence-source-setup",
+    "confluence-connection",
+    "confluence-pipeline",
+    "confluence-reference",
+    "confluence-limits",
+    "confluence-faq",
+    "confluence-troubleshoot"
+   ],
+   "notes": null,
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/confluence"
   },
   {
    "key": "cribl",
    "name": "Cribl",
-   "line_of_business": "Operations",
-   "subcategory": "IT",
-   "category_source": "ours",
+   "line_of_business": "Other",
+   "subcategory": null,
+   "category_source": "none",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Cribl from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -333,14 +487,25 @@
     "worker_groups"
    ],
    "extra_pages": [],
+   "pages": [
+    "cribl",
+    "cribl-source-setup",
+    "cribl-connection",
+    "cribl-pipeline",
+    "cribl-reference",
+    "cribl-limits",
+    "cribl-faq",
+    "cribl-troubleshoot"
+   ],
+   "notes": null,
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/cribl"
   },
   {
    "key": "crowdstrike-falcon-event-stream",
    "name": "CrowdStrike Falcon Event Stream",
-   "line_of_business": "Operations",
-   "subcategory": "Security",
-   "category_source": "ours",
+   "line_of_business": "Other",
+   "subcategory": null,
+   "category_source": "none",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for CrowdStrike Falcon Event Stream from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -354,6 +519,17 @@
     "events"
    ],
    "extra_pages": [],
+   "pages": [
+    "crowdstrike-falcon-event-stream",
+    "crowdstrike-falcon-event-stream-source-setup",
+    "crowdstrike-falcon-event-stream-connection",
+    "crowdstrike-falcon-event-stream-pipeline",
+    "crowdstrike-falcon-event-stream-reference",
+    "crowdstrike-falcon-event-stream-limits",
+    "crowdstrike-falcon-event-stream-faq",
+    "crowdstrike-falcon-event-stream-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#security-and-audit-log-connectors",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/crowdstrike-falcon-event-stream"
   },
   {
@@ -376,6 +552,17 @@
    "extra_pages": [
     "parquet-source-setup"
    ],
+   "pages": [
+    "d365",
+    "d365-source-setup",
+    "d365-connection",
+    "d365-pipeline",
+    "d365-reference",
+    "d365-limits",
+    "d365-faq",
+    "d365-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#microsoft-dynamics-365",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/d365"
   },
   {
@@ -398,14 +585,23 @@
     "repositories"
    ],
    "extra_pages": [],
+   "pages": [
+    "github-overview",
+    "github-source-setup",
+    "github-connection",
+    "github-pipeline",
+    "github-reference",
+    "github-limits"
+   ],
+   "notes": null,
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/github-overview"
   },
   {
    "key": "gitlab",
    "name": "GitLab",
-   "line_of_business": "Productivity",
-   "subcategory": "Collaboration",
-   "category_source": "ours",
+   "line_of_business": "Other",
+   "subcategory": null,
+   "category_source": "none",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for GitLab from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -422,6 +618,17 @@
     "projects"
    ],
    "extra_pages": [],
+   "pages": [
+    "gitlab",
+    "gitlab-source-setup",
+    "gitlab-connection",
+    "gitlab-pipeline",
+    "gitlab-reference",
+    "gitlab-limits",
+    "gitlab-faq",
+    "gitlab-troubleshoot"
+   ],
+   "notes": null,
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/gitlab"
   },
   {
@@ -444,6 +651,17 @@
     "shortcuts"
    ],
    "extra_pages": [],
+   "pages": [
+    "glean",
+    "glean-source-setup",
+    "glean-connection",
+    "glean-pipeline",
+    "glean-reference",
+    "glean-limits",
+    "glean-faq",
+    "glean-troubleshoot"
+   ],
+   "notes": null,
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/glean"
   },
   {
@@ -466,6 +684,17 @@
     "messages"
    ],
    "extra_pages": [],
+   "pages": [
+    "gmail",
+    "gmail-source-setup",
+    "gmail-connection",
+    "gmail-pipeline",
+    "gmail-reference",
+    "gmail-limits",
+    "gmail-faq",
+    "gmail-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#gmail",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/gmail"
   },
   {
@@ -493,6 +722,16 @@
    "extra_pages": [
     "concepts"
    ],
+   "pages": [
+    "google-ads",
+    "google-ads-source-setup",
+    "google-ads-connection",
+    "google-ads-pipeline",
+    "google-ads-reference",
+    "google-ads-limits",
+    "google-ads-troubleshoot"
+   ],
+   "notes": "references/ads.md#google-ads",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/google-ads"
   },
   {
@@ -517,14 +756,25 @@
    "extra_pages": [
     "concepts"
    ],
+   "pages": [
+    "google-analytics",
+    "google-analytics-source-setup",
+    "google-analytics-connection",
+    "google-analytics-pipeline",
+    "google-analytics-reference",
+    "google-analytics-limits",
+    "google-analytics-faq",
+    "google-analytics-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#google-analytics-raw-data-ga4",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/google-analytics"
   },
   {
    "key": "google-analytics-aggregated",
    "name": "Google Analytics Aggregated",
-   "line_of_business": "Customer 360",
-   "subcategory": "Acquisition",
-   "category_source": "ours",
+   "line_of_business": "Other",
+   "subcategory": null,
+   "category_source": "none",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Google Analytics Aggregated from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -540,6 +790,17 @@
     "website_overview"
    ],
    "extra_pages": [],
+   "pages": [
+    "google-analytics-aggregated",
+    "google-analytics-aggregated-source-setup",
+    "google-analytics-aggregated-connection",
+    "google-analytics-aggregated-pipeline",
+    "google-analytics-aggregated-reference",
+    "google-analytics-aggregated-limits",
+    "google-analytics-aggregated-faq",
+    "google-analytics-aggregated-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#google-analytics-aggregated",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/google-analytics-aggregated"
   },
   {
@@ -561,6 +822,17 @@
     "source-setup-u2m",
     "source-setup-u2m-databricks-managed"
    ],
+   "pages": [
+    "google-drive",
+    "google-drive-source-setup",
+    "google-drive-connection",
+    "google-drive-pipeline",
+    "google-drive-reference",
+    "google-drive-limits",
+    "google-drive-faq",
+    "google-drive-troubleshoot"
+   ],
+   "notes": "references/file-connectors.md",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/google-drive"
   },
   {
@@ -579,19 +851,31 @@
     "default"
    ],
    "source_table_examples": [
+    "custom_report",
     "search_analytics_all_fields",
     "search_analytics_by_page",
     "sites"
    ],
    "extra_pages": [],
+   "pages": [
+    "google-search-console",
+    "google-search-console-source-setup",
+    "google-search-console-connection",
+    "google-search-console-pipeline",
+    "google-search-console-reference",
+    "google-search-console-limits",
+    "google-search-console-faq",
+    "google-search-console-troubleshoot"
+   ],
+   "notes": null,
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/google-search-console"
   },
   {
    "key": "google-workspace",
    "name": "Google Workspace",
-   "line_of_business": "Operations",
-   "subcategory": "Security",
-   "category_source": "ours",
+   "line_of_business": "Other",
+   "subcategory": null,
+   "category_source": "none",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Google Workspace from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -606,6 +890,17 @@
     "login"
    ],
    "extra_pages": [],
+   "pages": [
+    "google-workspace",
+    "google-workspace-source-setup",
+    "google-workspace-connection",
+    "google-workspace-pipeline",
+    "google-workspace-reference",
+    "google-workspace-limits",
+    "google-workspace-faq",
+    "google-workspace-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#security-and-audit-log-connectors",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/google-workspace"
   },
   {
@@ -628,6 +923,16 @@
     "marketing_emails"
    ],
    "extra_pages": [],
+   "pages": [
+    "hubspot-overview",
+    "hubspot-source-setup",
+    "hubspot-connection",
+    "hubspot-pipeline",
+    "hubspot-reference",
+    "hubspot-limits",
+    "hubspot-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#hubspot",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/hubspot-overview"
   },
   {
@@ -650,14 +955,25 @@
     "projects"
    ],
    "extra_pages": [],
+   "pages": [
+    "jira",
+    "jira-source-setup",
+    "jira-connection",
+    "jira-pipeline",
+    "jira-reference",
+    "jira-limits",
+    "jira-faq",
+    "jira-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#jira",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/jira"
   },
   {
    "key": "kafka",
    "name": "Kafka",
-   "line_of_business": "Streaming",
-   "subcategory": "Message bus",
-   "category_source": "ours",
+   "line_of_business": "Other",
+   "subcategory": null,
+   "category_source": "none",
    "stage": "Beta",
    "stage_note": "",
    "admin_enables_preview": true,
@@ -665,10 +981,19 @@
    "preview_channel_in_docs": true,
    "max_tables_per_pipeline": null,
    "source_schema_examples": [],
-   "source_table_examples": [
-    "N"
-   ],
+   "source_table_examples": [],
    "extra_pages": [],
+   "pages": [
+    "kafka",
+    "kafka-source-setup",
+    "kafka-connection",
+    "kafka-pipeline",
+    "kafka-reference",
+    "kafka-limits",
+    "kafka-faq",
+    "kafka-troubleshoot"
+   ],
+   "notes": "references/streaming.md",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/kafka"
   },
   {
@@ -699,6 +1024,16 @@
    "extra_pages": [
     "concepts"
    ],
+   "pages": [
+    "linkedin-ads",
+    "linkedin-ads-source-setup",
+    "linkedin-ads-connection",
+    "linkedin-ads-pipeline",
+    "linkedin-ads-reference",
+    "linkedin-ads-limits",
+    "linkedin-ads-troubleshoot"
+   ],
+   "notes": "references/ads.md",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/linkedin-ads"
   },
   {
@@ -721,6 +1056,17 @@
     "leads"
    ],
    "extra_pages": [],
+   "pages": [
+    "marketo",
+    "marketo-source-setup",
+    "marketo-connection",
+    "marketo-pipeline",
+    "marketo-reference",
+    "marketo-limits",
+    "marketo-faq",
+    "marketo-troubleshoot"
+   ],
+   "notes": null,
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/marketo"
   },
   {
@@ -748,14 +1094,25 @@
    "extra_pages": [
     "concepts"
    ],
+   "pages": [
+    "meta-ads",
+    "meta-ads-source-setup",
+    "meta-ads-connection",
+    "meta-ads-pipeline",
+    "meta-ads-reference",
+    "meta-ads-limits",
+    "meta-ads-faq",
+    "meta-ads-troubleshoot"
+   ],
+   "notes": "references/ads.md#meta-ads",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/meta-ads"
   },
   {
    "key": "microsoft-365",
    "name": "Microsoft 365 Unified Audit Logs",
-   "line_of_business": "Operations",
-   "subcategory": "Security",
-   "category_source": "ours",
+   "line_of_business": "Other",
+   "subcategory": null,
+   "category_source": "none",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Microsoft 365 Unified Audit Logs from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -769,14 +1126,25 @@
     "source_table"
    ],
    "extra_pages": [],
+   "pages": [
+    "microsoft-365",
+    "microsoft-365-source-setup",
+    "microsoft-365-connection",
+    "microsoft-365-pipeline",
+    "microsoft-365-reference",
+    "microsoft-365-limits",
+    "microsoft-365-faq",
+    "microsoft-365-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#security-and-audit-log-connectors",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/microsoft-365"
   },
   {
    "key": "microsoft-entra-id",
    "name": "Microsoft Entra ID",
-   "line_of_business": "Operations",
-   "subcategory": "Security",
-   "category_source": "ours",
+   "line_of_business": "Other",
+   "subcategory": null,
+   "category_source": "none",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Microsoft Entra ID from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -792,7 +1160,50 @@
     "users"
    ],
    "extra_pages": [],
+   "pages": [
+    "microsoft-entra-id",
+    "microsoft-entra-id-source-setup",
+    "microsoft-entra-id-connection",
+    "microsoft-entra-id-pipeline",
+    "microsoft-entra-id-reference",
+    "microsoft-entra-id-limits",
+    "microsoft-entra-id-faq",
+    "microsoft-entra-id-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#security-and-audit-log-connectors",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/microsoft-entra-id"
+  },
+  {
+   "key": "microsoft-graph-logs",
+   "name": "Microsoft Graph Logs",
+   "line_of_business": "Other",
+   "subcategory": null,
+   "category_source": "none",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Microsoft Graph Logs from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": false,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "security_alerts"
+   ],
+   "extra_pages": [],
+   "pages": [
+    "microsoft-graph-logs",
+    "microsoft-graph-logs-source-setup",
+    "microsoft-graph-logs-connection",
+    "microsoft-graph-logs-pipeline",
+    "microsoft-graph-logs-reference",
+    "microsoft-graph-logs-limits",
+    "microsoft-graph-logs-faq",
+    "microsoft-graph-logs-troubleshoot"
+   ],
+   "notes": null,
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/microsoft-graph-logs"
   },
   {
    "key": "monday-com",
@@ -815,6 +1226,17 @@
     "users"
    ],
    "extra_pages": [],
+   "pages": [
+    "monday-com",
+    "monday-com-source-setup",
+    "monday-com-connection",
+    "monday-com-pipeline",
+    "monday-com-reference",
+    "monday-com-limits",
+    "monday-com-faq",
+    "monday-com-troubleshoot"
+   ],
+   "notes": null,
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/monday-com"
   },
   {
@@ -822,7 +1244,7 @@
    "name": "Netskope Logs",
    "line_of_business": "Operations",
    "subcategory": "Security",
-   "category_source": "ours",
+   "category_source": "series",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Netskope Logs from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -832,6 +1254,17 @@
    "source_schema_examples": [],
    "source_table_examples": [],
    "extra_pages": [],
+   "pages": [
+    "netskope-logs",
+    "netskope-logs-source-setup",
+    "netskope-logs-connection",
+    "netskope-logs-pipeline",
+    "netskope-logs-reference",
+    "netskope-logs-limits",
+    "netskope-logs-faq",
+    "netskope-logs-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#security-and-audit-log-connectors",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/netskope-logs"
   },
   {
@@ -839,7 +1272,7 @@
    "name": "NetSuite",
    "line_of_business": "Finance",
    "subcategory": null,
-   "category_source": "ours",
+   "category_source": "series",
    "stage": "GA",
    "stage_note": "",
    "admin_enables_preview": false,
@@ -855,6 +1288,15 @@
     "transaction"
    ],
    "extra_pages": [],
+   "pages": [
+    "netsuite",
+    "netsuite-source-setup",
+    "netsuite-connection",
+    "netsuite-pipeline",
+    "netsuite-reference",
+    "netsuite-limits"
+   ],
+   "notes": "references/connector-notes.md#netsuite",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/netsuite"
   },
   {
@@ -878,14 +1320,25 @@
     "pages"
    ],
    "extra_pages": [],
+   "pages": [
+    "notion",
+    "notion-source-setup",
+    "notion-connection",
+    "notion-pipeline",
+    "notion-reference",
+    "notion-limits",
+    "notion-faq",
+    "notion-troubleshoot"
+   ],
+   "notes": null,
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/notion"
   },
   {
    "key": "okta-system-logs",
    "name": "Okta System Logs",
-   "line_of_business": "Operations",
-   "subcategory": "Security",
-   "category_source": "ours",
+   "line_of_business": "Other",
+   "subcategory": null,
+   "category_source": "none",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Okta System Logs from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -899,14 +1352,25 @@
     "system_logs"
    ],
    "extra_pages": [],
+   "pages": [
+    "okta-system-logs",
+    "okta-system-logs-source-setup",
+    "okta-system-logs-connection",
+    "okta-system-logs-pipeline",
+    "okta-system-logs-reference",
+    "okta-system-logs-limits",
+    "okta-system-logs-faq",
+    "okta-system-logs-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#security-and-audit-log-connectors",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/okta-system-logs"
   },
   {
    "key": "onedrive",
    "name": "OneDrive",
-   "line_of_business": "Productivity",
-   "subcategory": "Enterprise knowledge",
-   "category_source": "ours",
+   "line_of_business": "Other",
+   "subcategory": null,
+   "category_source": "none",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. Workspace admins can control access to this feature from the Previews page by opting into the Lakeflow Connect for OneDrive For Business preview. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -919,6 +1383,14 @@
     "source-setup-u2m",
     "source-setup-u2m-databricks-managed"
    ],
+   "pages": [
+    "onedrive",
+    "onedrive-connection",
+    "onedrive-pipeline",
+    "onedrive-reference",
+    "onedrive-limits"
+   ],
+   "notes": "references/file-connectors.md",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/onedrive"
   },
   {
@@ -942,14 +1414,25 @@
     "users"
    ],
    "extra_pages": [],
+   "pages": [
+    "openai",
+    "openai-source-setup",
+    "openai-connection",
+    "openai-pipeline",
+    "openai-reference",
+    "openai-limits",
+    "openai-faq",
+    "openai-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#openai",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/openai"
   },
   {
    "key": "oracle-eloqua",
    "name": "Oracle Eloqua",
-   "line_of_business": "Customer 360",
-   "subcategory": "Engagement",
-   "category_source": "ours",
+   "line_of_business": "Other",
+   "subcategory": null,
+   "category_source": "none",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Oracle Eloqua from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -960,11 +1443,23 @@
     "default"
    ],
    "source_table_examples": [
+    "activity_email_send",
     "campaign",
     "contact",
     "form_submission"
    ],
    "extra_pages": [],
+   "pages": [
+    "oracle-eloqua",
+    "oracle-eloqua-source-setup",
+    "oracle-eloqua-connection",
+    "oracle-eloqua-pipeline",
+    "oracle-eloqua-reference",
+    "oracle-eloqua-limits",
+    "oracle-eloqua-faq",
+    "oracle-eloqua-troubleshoot"
+   ],
+   "notes": null,
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/oracle-eloqua"
   },
   {
@@ -986,6 +1481,17 @@
     "email_messages"
    ],
    "extra_pages": [],
+   "pages": [
+    "outlook-overview",
+    "outlook-source-setup",
+    "outlook-connection",
+    "outlook-pipeline",
+    "outlook-reference",
+    "outlook-limits",
+    "outlook-faq",
+    "outlook-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#outlook",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/outlook-overview"
   },
   {
@@ -993,7 +1499,7 @@
    "name": "PagerDuty",
    "line_of_business": "Operations",
    "subcategory": "IT",
-   "category_source": "ours",
+   "category_source": "series",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for PagerDuty from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -1009,14 +1515,25 @@
     "log_entries"
    ],
    "extra_pages": [],
+   "pages": [
+    "pagerduty",
+    "pagerduty-source-setup",
+    "pagerduty-connection",
+    "pagerduty-pipeline",
+    "pagerduty-reference",
+    "pagerduty-limits",
+    "pagerduty-faq",
+    "pagerduty-troubleshoot"
+   ],
+   "notes": null,
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/pagerduty"
   },
   {
    "key": "paypal",
    "name": "PayPal",
-   "line_of_business": "Finance",
+   "line_of_business": "Other",
    "subcategory": null,
-   "category_source": "ours",
+   "category_source": "none",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for PayPal from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -1032,6 +1549,17 @@
     "transaction"
    ],
    "extra_pages": [],
+   "pages": [
+    "paypal",
+    "paypal-source-setup",
+    "paypal-connection",
+    "paypal-pipeline",
+    "paypal-reference",
+    "paypal-limits",
+    "paypal-faq",
+    "paypal-troubleshoot"
+   ],
+   "notes": null,
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/paypal"
   },
   {
@@ -1056,14 +1584,25 @@
     "report"
    ],
    "extra_pages": [],
+   "pages": [
+    "pendo-overview",
+    "pendo-source-setup",
+    "pendo-connection",
+    "pendo-pipeline",
+    "pendo-reference",
+    "pendo-limits",
+    "pendo-faq",
+    "pendo-troubleshoot"
+   ],
+   "notes": null,
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/pendo-overview"
   },
   {
    "key": "productboard",
    "name": "Productboard",
-   "line_of_business": "Productivity",
-   "subcategory": "Collaboration",
-   "category_source": "ours",
+   "line_of_business": "Other",
+   "subcategory": null,
+   "category_source": "none",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Productboard from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -1079,14 +1618,25 @@
     "notes"
    ],
    "extra_pages": [],
+   "pages": [
+    "productboard",
+    "productboard-source-setup",
+    "productboard-connection",
+    "productboard-pipeline",
+    "productboard-reference",
+    "productboard-limits",
+    "productboard-faq",
+    "productboard-troubleshoot"
+   ],
+   "notes": null,
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/productboard"
   },
   {
    "key": "quickbooks",
    "name": "QuickBooks",
-   "line_of_business": "Finance",
+   "line_of_business": "Other",
    "subcategory": null,
-   "category_source": "ours",
+   "category_source": "none",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for QuickBooks from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -1102,14 +1652,25 @@
     "payment"
    ],
    "extra_pages": [],
+   "pages": [
+    "quickbooks",
+    "quickbooks-source-setup",
+    "quickbooks-connection",
+    "quickbooks-pipeline",
+    "quickbooks-reference",
+    "quickbooks-limits",
+    "quickbooks-faq",
+    "quickbooks-troubleshoot"
+   ],
+   "notes": null,
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/quickbooks"
   },
   {
    "key": "rabbitmq",
    "name": "RabbitMQ",
-   "line_of_business": "Streaming",
-   "subcategory": "Message bus",
-   "category_source": "ours",
+   "line_of_business": "Other",
+   "subcategory": null,
+   "category_source": "none",
    "stage": "Beta",
    "stage_note": "",
    "admin_enables_preview": false,
@@ -1119,6 +1680,17 @@
    "source_schema_examples": [],
    "source_table_examples": [],
    "extra_pages": [],
+   "pages": [
+    "rabbitmq",
+    "rabbitmq-source-setup",
+    "rabbitmq-connection",
+    "rabbitmq-pipeline",
+    "rabbitmq-reference",
+    "rabbitmq-limits",
+    "rabbitmq-faq",
+    "rabbitmq-troubleshoot"
+   ],
+   "notes": "references/streaming.md",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/rabbitmq"
   },
   {
@@ -1146,6 +1718,17 @@
    "extra_pages": [
     "concepts"
    ],
+   "pages": [
+    "reddit-ads",
+    "reddit-ads-source-setup",
+    "reddit-ads-connection",
+    "reddit-ads-pipeline",
+    "reddit-ads-reference",
+    "reddit-ads-limits",
+    "reddit-ads-faq",
+    "reddit-ads-troubleshoot"
+   ],
+   "notes": "references/ads.md",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/reddit-ads"
   },
   {
@@ -1173,6 +1756,15 @@
     "concepts",
     "formula-fields"
    ],
+   "pages": [
+    "salesforce-pipeline",
+    "salesforce-connection",
+    "salesforce-reference",
+    "salesforce-limits",
+    "salesforce-faq",
+    "salesforce-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#salesforce",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/salesforce-pipeline"
   },
   {
@@ -1196,6 +1788,17 @@
     "subusers"
    ],
    "extra_pages": [],
+   "pages": [
+    "sendgrid",
+    "sendgrid-source-setup",
+    "sendgrid-connection",
+    "sendgrid-pipeline",
+    "sendgrid-reference",
+    "sendgrid-limits",
+    "sendgrid-faq",
+    "sendgrid-troubleshoot"
+   ],
+   "notes": null,
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/sendgrid"
   },
   {
@@ -1203,7 +1806,7 @@
    "name": "ServiceNow",
    "line_of_business": "Operations",
    "subcategory": "IT",
-   "category_source": "ours",
+   "category_source": "series",
    "stage": "GA",
    "stage_note": "",
    "admin_enables_preview": false,
@@ -1218,6 +1821,17 @@
     "problem"
    ],
    "extra_pages": [],
+   "pages": [
+    "servicenow",
+    "servicenow-source-setup",
+    "servicenow-connection",
+    "servicenow-pipeline",
+    "servicenow-reference",
+    "servicenow-limits",
+    "servicenow-faq",
+    "servicenow-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#servicenow",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/servicenow"
   },
   {
@@ -1243,6 +1857,16 @@
    "extra_pages": [
     "concepts"
    ],
+   "pages": [
+    "sfmc-overview",
+    "sfmc-source-setup",
+    "sfmc-connection",
+    "sfmc-pipeline",
+    "sfmc-reference",
+    "sfmc-limits",
+    "sfmc-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#salesforce-marketing-cloud",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/sfmc-overview"
   },
   {
@@ -1267,14 +1891,24 @@
     "source-setup-u2m",
     "source-setup-u2m-databricks-managed"
    ],
+   "pages": [
+    "sharepoint",
+    "sharepoint-connection",
+    "sharepoint-pipeline",
+    "sharepoint-reference",
+    "sharepoint-limits",
+    "sharepoint-faq",
+    "sharepoint-troubleshoot"
+   ],
+   "notes": "references/file-connectors.md",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/sharepoint"
   },
   {
    "key": "shopify",
    "name": "Shopify",
-   "line_of_business": "Customer 360",
-   "subcategory": "Relationship",
-   "category_source": "ours",
+   "line_of_business": "Other",
+   "subcategory": null,
+   "category_source": "none",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Shopify from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -1290,6 +1924,17 @@
     "products"
    ],
    "extra_pages": [],
+   "pages": [
+    "shopify",
+    "shopify-source-setup",
+    "shopify-connection",
+    "shopify-pipeline",
+    "shopify-reference",
+    "shopify-limits",
+    "shopify-faq",
+    "shopify-troubleshoot"
+   ],
+   "notes": null,
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/shopify"
   },
   {
@@ -1312,6 +1957,16 @@
     "7483920174635241"
    ],
    "extra_pages": [],
+   "pages": [
+    "smartsheet-overview",
+    "smartsheet-source-setup",
+    "smartsheet-connection",
+    "smartsheet-pipeline",
+    "smartsheet-reference",
+    "smartsheet-limits",
+    "smartsheet-troubleshoot"
+   ],
+   "notes": null,
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/smartsheet-overview"
   },
   {
@@ -1319,7 +1974,7 @@
    "name": "Square",
    "line_of_business": "Finance",
    "subcategory": null,
-   "category_source": "ours",
+   "category_source": "series",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Square from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -1335,6 +1990,17 @@
     "payments"
    ],
    "extra_pages": [],
+   "pages": [
+    "square",
+    "square-source-setup",
+    "square-connection",
+    "square-pipeline",
+    "square-reference",
+    "square-limits",
+    "square-faq",
+    "square-troubleshoot"
+   ],
+   "notes": null,
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/square"
   },
   {
@@ -1342,7 +2008,7 @@
    "name": "Strac",
    "line_of_business": "Operations",
    "subcategory": "Security",
-   "category_source": "ours",
+   "category_source": "series",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Strac from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -1356,14 +2022,25 @@
     "audit_events"
    ],
    "extra_pages": [],
+   "pages": [
+    "strac",
+    "strac-source-setup",
+    "strac-connection",
+    "strac-pipeline",
+    "strac-reference",
+    "strac-limits",
+    "strac-faq",
+    "strac-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#security-and-audit-log-connectors",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/strac"
   },
   {
    "key": "surveymonkey",
    "name": "SurveyMonkey",
-   "line_of_business": "Customer 360",
-   "subcategory": "Experience",
-   "category_source": "ours",
+   "line_of_business": "Other",
+   "subcategory": null,
+   "category_source": "none",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for SurveyMonkey from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -1379,6 +2056,17 @@
     "surveys"
    ],
    "extra_pages": [],
+   "pages": [
+    "surveymonkey",
+    "surveymonkey-source-setup",
+    "surveymonkey-connection",
+    "surveymonkey-pipeline",
+    "surveymonkey-reference",
+    "surveymonkey-limits",
+    "surveymonkey-faq",
+    "surveymonkey-troubleshoot"
+   ],
+   "notes": null,
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/surveymonkey"
   },
   {
@@ -1401,14 +2089,25 @@
     "custom_report"
    ],
    "extra_pages": [],
+   "pages": [
+    "tiktok-ads",
+    "tiktok-ads-source-setup",
+    "tiktok-ads-connection",
+    "tiktok-ads-pipeline",
+    "tiktok-ads-reference",
+    "tiktok-ads-limits",
+    "tiktok-ads-faq",
+    "tiktok-ads-troubleshoot"
+   ],
+   "notes": "references/ads.md",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/tiktok-ads"
   },
   {
    "key": "veeva-vault",
    "name": "Veeva Vault",
-   "line_of_business": "Productivity",
-   "subcategory": "Enterprise knowledge",
-   "category_source": "ours",
+   "line_of_business": "Other",
+   "subcategory": null,
+   "category_source": "none",
    "stage": "Beta",
    "stage_note": "",
    "admin_enables_preview": false,
@@ -1425,6 +2124,16 @@
    "extra_pages": [
     "concepts"
    ],
+   "pages": [
+    "veeva-vault",
+    "veeva-vault-source-setup",
+    "veeva-vault-connection",
+    "veeva-vault-pipeline",
+    "veeva-vault-reference",
+    "veeva-vault-limits",
+    "veeva-vault-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#veeva-vault",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/veeva-vault"
   },
   {
@@ -1432,7 +2141,7 @@
    "name": "Verkada",
    "line_of_business": "Operations",
    "subcategory": "Security",
-   "category_source": "ours",
+   "category_source": "series",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Verkada from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -1447,14 +2156,25 @@
     "users"
    ],
    "extra_pages": [],
+   "pages": [
+    "verkada",
+    "verkada-source-setup",
+    "verkada-connection",
+    "verkada-pipeline",
+    "verkada-reference",
+    "verkada-limits",
+    "verkada-faq",
+    "verkada-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#security-and-audit-log-connectors",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/verkada"
   },
   {
    "key": "vimeo",
    "name": "Vimeo",
-   "line_of_business": "Operations",
-   "subcategory": "Security",
-   "category_source": "ours",
+   "line_of_business": "Other",
+   "subcategory": null,
+   "category_source": "none",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Vimeo from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -1471,6 +2191,17 @@
     "teams"
    ],
    "extra_pages": [],
+   "pages": [
+    "vimeo",
+    "vimeo-source-setup",
+    "vimeo-connection",
+    "vimeo-pipeline",
+    "vimeo-reference",
+    "vimeo-limits",
+    "vimeo-faq",
+    "vimeo-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#security-and-audit-log-connectors",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/vimeo"
   },
   {
@@ -1478,7 +2209,7 @@
    "name": "Wiz Audit Logs",
    "line_of_business": "Operations",
    "subcategory": "Security",
-   "category_source": "ours",
+   "category_source": "series",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Wiz Audit Logs from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -1488,14 +2219,25 @@
    "source_schema_examples": [],
    "source_table_examples": [],
    "extra_pages": [],
+   "pages": [
+    "wiz-audit-logs",
+    "wiz-audit-logs-source-setup",
+    "wiz-audit-logs-connection",
+    "wiz-audit-logs-pipeline",
+    "wiz-audit-logs-reference",
+    "wiz-audit-logs-limits",
+    "wiz-audit-logs-faq",
+    "wiz-audit-logs-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#security-and-audit-log-connectors",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/wiz-audit-logs"
   },
   {
    "key": "workday-activity-logging",
    "name": "Workday Activity Logging",
-   "line_of_business": "Operations",
-   "subcategory": "Security",
-   "category_source": "ours",
+   "line_of_business": "Other",
+   "subcategory": null,
+   "category_source": "none",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Workday Activity Logging from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -1509,6 +2251,17 @@
     "activity_logging"
    ],
    "extra_pages": [],
+   "pages": [
+    "workday-activity-logging",
+    "workday-activity-logging-source-setup",
+    "workday-activity-logging-connection",
+    "workday-activity-logging-pipeline",
+    "workday-activity-logging-reference",
+    "workday-activity-logging-limits",
+    "workday-activity-logging-faq",
+    "workday-activity-logging-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#security-and-audit-log-connectors",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/workday-activity-logging"
   },
   {
@@ -1516,7 +2269,7 @@
    "name": "Workday HCM",
    "line_of_business": "Operations",
    "subcategory": "HR",
-   "category_source": "ours",
+   "category_source": "series",
    "stage": "Beta",
    "stage_note": "",
    "admin_enables_preview": false,
@@ -1533,6 +2286,16 @@
    "extra_pages": [
     "setup"
    ],
+   "pages": [
+    "workday-hcm-overview",
+    "workday-hcm-connection",
+    "workday-hcm-pipeline",
+    "workday-hcm-reference",
+    "workday-hcm-limits",
+    "workday-hcm-faq",
+    "workday-hcm-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#workday-hcm",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/workday-hcm-overview"
   },
   {
@@ -1540,7 +2303,7 @@
    "name": "Workday Reports",
    "line_of_business": "Operations",
    "subcategory": "HR",
-   "category_source": "ours",
+   "category_source": "series",
    "stage": "GA",
    "stage_note": "",
    "admin_enables_preview": false,
@@ -1552,6 +2315,17 @@
    "extra_pages": [
     "incremental"
    ],
+   "pages": [
+    "workday-reports",
+    "workday-reports-source-setup",
+    "workday-reports-connection",
+    "workday-reports-pipeline",
+    "workday-reports-reference",
+    "workday-reports-limits",
+    "workday-reports-faq",
+    "workday-reports-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#workday-reports",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/workday-reports"
   },
   {
@@ -1559,7 +2333,7 @@
    "name": "Workiva",
    "line_of_business": "Finance",
    "subcategory": null,
-   "category_source": "ours",
+   "category_source": "series",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. Workspace admins can control access to this feature from the Previews page by opting into the Lakeflow Connect for Workiva preview. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -1575,7 +2349,52 @@
     "users"
    ],
    "extra_pages": [],
+   "pages": [
+    "workiva",
+    "workiva-source-setup",
+    "workiva-connection",
+    "workiva-pipeline",
+    "workiva-reference",
+    "workiva-limits",
+    "workiva-faq",
+    "workiva-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#workiva",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/workiva"
+  },
+  {
+   "key": "xero",
+   "name": "Xero",
+   "line_of_business": "Other",
+   "subcategory": null,
+   "category_source": "none",
+   "stage": "Beta",
+   "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Xero from the Previews page. See Manage Databricks previews.",
+   "admin_enables_preview": true,
+   "browser_sign_in": true,
+   "preview_channel_in_docs": false,
+   "max_tables_per_pipeline": null,
+   "source_schema_examples": [
+    "default"
+   ],
+   "source_table_examples": [
+    "contacts",
+    "invoices",
+    "payments"
+   ],
+   "extra_pages": [],
+   "pages": [
+    "xero",
+    "xero-source-setup",
+    "xero-connection",
+    "xero-pipeline",
+    "xero-reference",
+    "xero-limits",
+    "xero-faq",
+    "xero-troubleshoot"
+   ],
+   "notes": null,
+   "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/xero"
   },
   {
    "key": "zendesk-support",
@@ -1599,6 +2418,17 @@
    "extra_pages": [
     "concepts"
    ],
+   "pages": [
+    "zendesk-support-overview",
+    "zendesk-support-source-setup",
+    "zendesk-support-connection",
+    "zendesk-support-pipeline",
+    "zendesk-support-reference",
+    "zendesk-support-limits",
+    "zendesk-support-faq",
+    "zendesk-support-troubleshoot"
+   ],
+   "notes": "references/connector-notes.md#zendesk-support",
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/zendesk-support-overview"
   },
   {
@@ -1606,7 +2436,7 @@
    "name": "Zip",
    "line_of_business": "Finance",
    "subcategory": null,
-   "category_source": "ours",
+   "category_source": "series",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Zip from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -1622,6 +2452,17 @@
     "requests"
    ],
    "extra_pages": [],
+   "pages": [
+    "zip",
+    "zip-source-setup",
+    "zip-connection",
+    "zip-pipeline",
+    "zip-reference",
+    "zip-limits",
+    "zip-faq",
+    "zip-troubleshoot"
+   ],
+   "notes": null,
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/zip"
   },
   {
@@ -1629,7 +2470,7 @@
    "name": "Zoho Books",
    "line_of_business": "Finance",
    "subcategory": null,
-   "category_source": "ours",
+   "category_source": "series",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Zoho Books from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -1646,14 +2487,25 @@
     "journals"
    ],
    "extra_pages": [],
+   "pages": [
+    "zoho-books",
+    "zoho-books-source-setup",
+    "zoho-books-connection",
+    "zoho-books-pipeline",
+    "zoho-books-reference",
+    "zoho-books-limits",
+    "zoho-books-faq",
+    "zoho-books-troubleshoot"
+   ],
+   "notes": null,
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/zoho-books"
   },
   {
    "key": "zoho-crm",
    "name": "Zoho CRM",
-   "line_of_business": "Customer 360",
-   "subcategory": "Relationship",
-   "category_source": "ours",
+   "line_of_business": "Other",
+   "subcategory": null,
+   "category_source": "none",
    "stage": "Beta",
    "stage_note": "This feature is in Beta. To use it, a workspace admin must turn on Lakeflow Connect for Zoho CRM from the Previews page. See Manage Databricks previews.",
    "admin_enables_preview": true,
@@ -1669,6 +2521,17 @@
     "leads"
    ],
    "extra_pages": [],
+   "pages": [
+    "zoho-crm",
+    "zoho-crm-source-setup",
+    "zoho-crm-connection",
+    "zoho-crm-pipeline",
+    "zoho-crm-reference",
+    "zoho-crm-limits",
+    "zoho-crm-faq",
+    "zoho-crm-troubleshoot"
+   ],
+   "notes": null,
    "docs": "https://docs.databricks.com/ingestion/lakeflow-connect/zoho-crm"
   }
  ]

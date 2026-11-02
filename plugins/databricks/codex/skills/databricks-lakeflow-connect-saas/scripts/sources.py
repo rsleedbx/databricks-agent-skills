@@ -1,13 +1,16 @@
 """Lakeflow Connect SaaS connector catalog: look up a connector, list a category, or rebuild the catalog.
 
-  sources.py show <connector>          # one connector: stage, auth hints, source_schema, docs pages
+  sources.py show <connector>          # one connector: stage, flags, source_schema, its notes section, docs pages
   sources.py list [--category <name>]  # every connector, or one line of business / subcategory
   sources.py categories                # the categories and their connectors
-  sources.py build                     # rebuild sources.json (next to this script) from the live docs
+  sources.py build                     # maintainers: rebuild sources.json (next to this script) from the live docs
 
-The catalog is sources.json next to this script. `build` reads only public pages on
-docs.databricks.com (the sitemap, then each connector's overview, connection and pipeline pages); the
-category of each connector is kept from CATEGORIES below.
+The catalog is sources.json next to this script. `build` is for maintainers updating the skill, not for an
+agent answering a user: it reads only public pages on docs.databricks.com (the sitemap, then each connector's
+overview, connection and pipeline pages, about 3 s) and rewrites sources.json. Each connector's category comes
+from CATEGORIES and its notes section from NOTES below. `build` prints the connectors in Other, warns about
+CATEGORIES or NOTES keys the docs no longer list, and stops if a notes file or heading is missing (the same
+check runs offline in tests/lakeflow_connect_saas_sources_test.py).
 """
 import argparse
 import html
@@ -27,35 +30,44 @@ BLOG_PROD = "https://www.databricks.com/blog/unify-your-productivity-and-ai-data
 
 # Database connectors belong to the databricks-lakeflow-connect skill.
 DATABASES = {"mysql", "postgresql", "sql-server", "oracle-integrated"}
-STANDARD_PAGES = {"", "overview", "connection", "source-setup", "pipeline", "limits", "reference", "faq", "troubleshoot"}
+STANDARD_PAGES = ("", "overview", "source-setup", "connection", "pipeline", "reference", "limits", "faq", "troubleshoot")  # in reading order
 
-# line of business -> subcategory -> connectors. "blog" rows come from the blog posts above; "ours" rows
-# are this skill's own placement for connectors the posts don't list.
+# Categories, for `list --category` only (notes are found by NOTES below, not by category).
+# "blog": listed in the blog posts above (Customer 360, Productivity). "series": a line of business the blog series
+# names, whose post isn't published yet. Every other connector is "Other" ("none").
 CATEGORIES = {
     ("Customer 360", "Acquisition", "blog"): "google-ads meta-ads tiktok-ads reddit-ads linkedin-ads google-analytics google-search-console",
-    ("Customer 360", "Acquisition", "ours"): "google-analytics-aggregated",
     ("Customer 360", "Engagement", "blog"): "sfmc sendgrid marketo",
-    ("Customer 360", "Engagement", "ours"): "oracle-eloqua",
     ("Customer 360", "Relationship", "blog"): "salesforce hubspot d365",
-    ("Customer 360", "Relationship", "ours"): "zoho-crm shopify",
     ("Customer 360", "Experience", "blog"): "zendesk-support amplitude pendo",
-    ("Customer 360", "Experience", "ours"): "surveymonkey",
     ("Productivity", "Collaboration", "blog"): "jira monday-com smartsheet aha github",
-    ("Productivity", "Collaboration", "ours"): "asana azure-devops gitlab productboard",
     ("Productivity", "Enterprise knowledge", "blog"): "confluence notion glean sharepoint google-drive",
-    ("Productivity", "Enterprise knowledge", "ours"): "onedrive veeva-vault",
     ("Productivity", "Email", "blog"): "outlook gmail",
     ("Productivity", "AI", "blog"): "openai anthropic",
-    ("Finance", None, "ours"): "anaplan workiva netsuite zoho-books square zip paypal quickbooks",
-    ("Operations", "IT", "ours"): "servicenow pagerduty celigo cribl",
-    ("Operations", "Security", "ours"): (
-        "1password-event-logs akamai-waf anysphere-audit-logs anysphere-organization atlassian-audit-logs "
-        "box-audit-logs crowdstrike-falcon-event-stream google-workspace microsoft-365 microsoft-entra-id "
-        "netskope-logs okta-system-logs strac verkada vimeo wiz-audit-logs workday-activity-logging"
-    ),
-    ("Operations", "HR", "ours"): "workday-hcm workday-reports",
-    ("Streaming", "Message bus", "ours"): "kafka rabbitmq",
+    ("Finance", None, "series"): "anaplan workiva netsuite zoho-books square zip",
+    ("Operations", "IT", "series"): "servicenow pagerduty celigo",
+    ("Operations", "Security", "series"): "anysphere-audit-logs anysphere-organization verkada netskope-logs wiz-audit-logs strac atlassian-audit-logs",
+    ("Operations", "HR", "series"): "workday-hcm workday-reports",
 }
+# connector -> the reference section with its notes (path relative to the skill folder). build() checks each exists.
+AUDIT = ("1password-event-logs akamai-waf anysphere-audit-logs anysphere-organization atlassian-audit-logs box-audit-logs "
+         "crowdstrike-falcon-event-stream google-workspace microsoft-365 microsoft-entra-id netskope-logs okta-system-logs "
+         "strac verkada vimeo wiz-audit-logs workday-activity-logging")
+NOTES = {
+    **{k: "references/ads.md" for k in ("linkedin-ads", "reddit-ads", "tiktok-ads")},
+    "google-ads": "references/ads.md#google-ads", "meta-ads": "references/ads.md#meta-ads",
+    **{k: "references/file-connectors.md" for k in ("sharepoint", "google-drive", "onedrive")},
+    **{k: "references/streaming.md" for k in ("kafka", "rabbitmq")},
+    **{k: "references/connector-notes.md#security-and-audit-log-connectors" for k in AUDIT.split()},
+    **{k: f"references/connector-notes.md#{a}" for k, a in {
+        "anaplan": "anaplan", "anthropic": "anthropic", "gmail": "gmail", "google-analytics-aggregated": "google-analytics-aggregated",
+        "google-analytics": "google-analytics-raw-data-ga4", "hubspot": "hubspot", "jira": "jira", "d365": "microsoft-dynamics-365",
+        "netsuite": "netsuite", "openai": "openai", "outlook": "outlook", "salesforce": "salesforce",
+        "sfmc": "salesforce-marketing-cloud", "servicenow": "servicenow", "veeva-vault": "veeva-vault",
+        "workday-hcm": "workday-hcm", "workday-reports": "workday-reports", "workiva": "workiva", "zendesk-support": "zendesk-support",
+    }.items()},
+}
+SKILL_DIR = Path(__file__).resolve().parent.parent
 STAGES = ("Private Preview", "Public Preview", "Beta", "Preview")
 FAILED = []  # URLs that couldn't be fetched; build() writes nothing if any
 
@@ -64,7 +76,7 @@ def category_of(key):
     for (lob, sub, src), names in CATEGORIES.items():
         if key in names.split():
             return {"line_of_business": lob, "subcategory": sub, "category_source": src}
-    return {"line_of_business": None, "subcategory": None, "category_source": None}
+    return {"line_of_business": "Other", "subcategory": None, "category_source": "none"}
 
 
 def fetch(url):
@@ -105,8 +117,10 @@ def one(key, slugs):
     longer = [k for k in slugs_conn(slugs) if k.startswith(key + "-")]  # google-analytics vs -aggregated
     pages = sorted(s[len(key) + 1:] for s in slugs if s.startswith(key + "-")
                    and not any(s == k or s.startswith(k + "-") for k in longer))
-    schemas = sorted(set(re.findall(r'source_schema"?\s*[:=]\s*"?([A-Za-z0-9_<>.-]+)', pipe)))
-    tables = sorted(set(re.findall(r'source_table"?\s*[:=]\s*"?([A-Za-z0-9_<>.-]+)', pipe)))[:5]
+    # "/" is in the class so Kafka's "N/A" stays whole and is dropped, instead of becoming "N".
+    schemas, tables = (sorted({v for v in re.findall(f'{f}"?\\s*[:=]\\s*"?([A-Za-z0-9_<>./-]+)', pipe) if v != "N/A"})
+                       for f in ("source_schema", "source_table"))
+    tables = tables[:5]
     return {
         "key": key,
         "name": re.sub(r"^(Ingest data from|Create an?) (.+?)( ingestion)?( pipeline)?$", r"\2",
@@ -122,6 +136,8 @@ def one(key, slugs):
         "source_schema_examples": schemas,
         "source_table_examples": tables,
         "extra_pages": [p for p in pages if p not in STANDARD_PAGES],
+        "pages": [base] + [f"{key}-{p}" for p in STANDARD_PAGES if p in pages and f"{key}-{p}" != base],  # only pages that exist
+        "notes": NOTES.get(key),
         "docs": LINK + base,
     }
 
@@ -141,12 +157,31 @@ def build():
     if FAILED:
         # A missing page reads as "no banner", i.e. GA with no flags: keep the old catalog instead.
         sys.exit(f"error: {len(FAILED)} page(s) failed to load; {CATALOG.name} not changed. Rerun build.")
-    missing = [r["key"] for r in rows if not r["line_of_business"]]
+    bad = [n for n in sorted(set(NOTES.values())) if not note_exists(n)]
+    if bad:
+        sys.exit("error: notes target missing (file or heading): " + " ".join(bad))
+    for name, table in (("CATEGORIES", " ".join(CATEGORIES.values()).split()), ("NOTES", NOTES)):
+        stale = sorted(set(table) - set(keys))
+        if stale:
+            print(f"warning: {name} keys not in the docs sitemap (renamed or removed?): " + " ".join(stale), file=sys.stderr)
     data = {"source": SITEMAP, "category_sources": [BLOG_C360, BLOG_PROD], "connectors": rows}
     CATALOG.write_text(json.dumps(data, indent=1) + "\n")
     print(f"{len(rows)} connectors -> {CATALOG}")
-    if missing:
-        print("no category yet (add to CATEGORIES): " + " ".join(missing))
+    other = [r["key"] for r in rows if r["line_of_business"] == "Other"]
+    print(f"Other ({len(other)}): " + " ".join(other))
+
+
+def note_exists(target):
+    """The file exists and, with an #anchor, has a heading with that GitHub-style anchor."""
+    path, _, anchor = target.partition("#")
+    f = SKILL_DIR / path
+    if not f.is_file():
+        return False
+    if not anchor:
+        return True
+    heads = re.findall(r"^#{1,6} (.*)$", f.read_text(), re.MULTILINE)
+    slug = lambda h: re.sub(r"[^\w\- ]", "", re.sub(r"[`*_~]", "", h.strip().lower())).replace(" ", "-")
+    return anchor in {slug(h) for h in heads}
 
 
 def load():
@@ -164,19 +199,21 @@ def find(name):
 def show(name):
     hits = find(name)
     if not hits:
-        sys.exit(f"no connector matches {name!r}; run `sources.py list`")
+        sys.exit(f"no connector matches {name!r} in the catalog; it may be newer than the catalog: "
+                 f"look for it in {LINK} (the docs win), or run `sources.py list`")
     for r in hits:
         print(json.dumps(r, indent=1))
-        k = r["key"]
-        print("pages:", " ".join(LINK + f"{k}-{p}" for p in ("source-setup", "connection", "pipeline", "reference", "limits")))
+        print("pages:", " ".join(LINK + p for p in r["pages"] + [f'{r["key"]}-{e}' for e in r["extra_pages"]]))
 
 
 def listing(category):
     for r in load():
         cat = " / ".join(x for x in (r["line_of_business"], r["subcategory"]) if x)
-        if category and category.lower() not in cat.lower():
+        names = {(r["line_of_business"] or "").lower(), (r["subcategory"] or "").lower(), cat.lower()}
+        if category and category.lower() not in names:
             continue
-        flags = " ".join(f for f, on in (("sign-in", r["browser_sign_in"]), ("admin-toggle", r["admin_enables_preview"])) if on)
+        flags = " ".join(f for f, on in (("sign-in", r["browser_sign_in"]), ("admin-toggle", r["admin_enables_preview"]),
+                                         ("notes", r.get("notes"))) if on)
         print(f'{r["key"]:32} {r["stage"]:15} {cat:40} {flags}')
 
 

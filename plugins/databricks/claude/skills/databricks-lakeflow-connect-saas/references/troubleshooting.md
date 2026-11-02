@@ -37,7 +37,7 @@ From the docs' general SaaS connector limitations (on each connector's `-limits`
 | SCD type 2 table has many more rows than the source | One row per version | Compare current rows by key, not total rows |
 | A connection that worked starts failing auth | The source revoked or expired the refresh token | Reauthorize the connection in Catalog Explorer |
 | Create fails or the connector isn't found | Previews toggle off, or the connector needs `channel: PREVIEW` | `sources.py show <connector>`: check `admin_enables_preview` and `preview_channel_in_docs` |
-| Every update re-reads a whole table | The table has no cursor (entity tables, formula fields, report snapshots) | Expected for that table type; see the connector's notes in the category file |
+| Every update re-reads a whole table | The table has no cursor (entity tables, formula fields, report snapshots) | Expected for that table type; see the connector's `notes` |
 | More tables than the pipeline allows | Per-pipeline table cap | `max_tables_per_pipeline` (250 where stated, NetSuite 200, Outlook 1): split the pipeline |
 
 ## Escalation

@@ -272,18 +272,31 @@
       "version": "0.1.0"
     },
     "databricks-lakeflow-connect": {
-      "description": "Build Lakeflow Connect managed ingestion pipelines from databases into Unity Catalog: SQL Server cloud and on-prem (change tracking or CDC), PostgreSQL and MySQL CDC, query-based ingestion. For Saa...",
+      "description": "Build managed ingestion pipelines with Lakeflow Connect from databases (SQL Server, PostgreSQL, MySQL, Oracle; CDC or query-based) into Unity Catalog. Also for demoing the Postgres connector with L...",
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
         "assets/databricks.png",
         "assets/databricks.svg",
-        "references/2-database-connectors.md",
-        "references/4-ingestion-decision-tree.md",
-        "references/5-troubleshooting-and-monitoring.md"
+        "references/anti-patterns.md",
+        "references/authoring-and-running.md",
+        "references/compute-and-feature-gates.md",
+        "references/database-source-behaviors.md",
+        "references/integrated-cdc.md",
+        "references/lakebase-as-postgres-source.md",
+        "references/postgresql-cdc.md",
+        "references/prerequisite-checks.md",
+        "references/query-based-connectors.md",
+        "references/query-based-pipeline.md",
+        "references/rows-per-run.md",
+        "references/source-sql-through-connection.md",
+        "references/sql-server-cdc.md",
+        "references/standard-cdc-gateway.md",
+        "references/troubleshooting-and-monitoring.md",
+        "scripts/rows_per_run.sql"
       ],
       "repo_dir": "skills",
-      "version": "0.1.0"
+      "version": "0.3.0"
     },
     "databricks-lakeflow-connect-saas": {
       "description": "Build Lakeflow Connect managed ingestion pipelines from SaaS applications into Unity Catalog: Customer 360 (Salesforce, HubSpot, Dynamics 365, Marketo, Salesforce Marketing Cloud, Google Ads, Meta...",
@@ -292,11 +305,10 @@
         "agents/openai.yaml",
         "assets/databricks.png",
         "assets/databricks.svg",
+        "references/ads.md",
         "references/authoring.md",
-        "references/customer-360.md",
-        "references/finance.md",
-        "references/operations.md",
-        "references/productivity.md",
+        "references/connector-notes.md",
+        "references/file-connectors.md",
         "references/streaming.md",
         "references/troubleshooting.md",
         "scripts/sources.json",
