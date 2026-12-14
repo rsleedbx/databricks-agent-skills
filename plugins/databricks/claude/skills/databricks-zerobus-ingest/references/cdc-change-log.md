@@ -1,6 +1,6 @@
 # Database changes through Zerobus: change log, silver, gold
 
-Use this when a CDC producer pushes a database's row changes to Zerobus and the user wants current tables, history tables, or both. Zerobus lands the changes; Lakeflow Spark Declarative Pipelines (the `databricks-pipelines` skill) turns them into tables. Each pattern here was tested end to end, with silver compared row by row, and version by version, against the source.
+Use this when a CDC producer pushes a database's row changes to Zerobus and the user wants current tables, history tables, or both. Zerobus lands the changes; Lakeflow Spark Declarative Pipelines (the `databricks-pipelines` skill) turns them into tables.
 
 ## The shape
 
@@ -24,14 +24,14 @@ CLUSTER BY (destination);
 
 The service principal the producer writes as needs `USE CATALOG`, `USE SCHEMA`, and `SELECT` and `MODIFY` on the table ([authentication.md](authentication.md)). **Send each `VARIANT` field as a JSON-encoded string.** Zerobus parses the string into `VARIANT`. A nested JSON object in a `VARIANT` field is rejected: "Record decoder/encoder error: invalid type: map, expected a string" (`NonRetriableException`). Read the fields with paths: `value:after:<column>::<type>`, `key:<column>::<type>`.
 
-Event size matters at volume. Drop what silver doesn't read, such as the before-image, transaction metadata and duplicate timestamps. In testing, that cut events from about 700 to about 340 bytes, half of what remained being the producer's position.
+Event size matters at volume. Drop what silver doesn't read, such as the before-image, transaction metadata and duplicate timestamps; that can halve an event. Much of what remains is the producer's position.
 
 ## Duplicates: Zerobus keeps them, and a key may not be unique
 
-- **Zerobus doesn't deduplicate.** An `idempotency_key` column is just data. When a producer restarts, it may resend every change since its last saved position, and those land as new rows. In testing, a producer killed and restarted turned 5 changes into 9 rows.
-- **Check that the producer's key is unique per change before relying on it.** One tested producer gave two different updates of the same row, made a few milliseconds apart, the same key. Deduplicating by that key alone would drop a real change.
+- **Zerobus doesn't deduplicate.** An `idempotency_key` column is just data. When a producer restarts, it may resend every change since its last saved position, and those land as new rows.
+- **Check that the producer's key is unique per change before relying on it.** A producer can give two different updates of the same row, made a few milliseconds apart, the same key. Deduplicating by that key alone would drop a real change.
 - **SCD type 1 silver absorbs the replays.** They arrive in order, so the last version wins.
-- **SCD type 2 silver doesn't.** A replay looks like the row changing back and forth: in testing, it added versions that never happened. Remove the replays first (below).
+- **SCD type 2 silver doesn't.** A replay looks like the row changing back and forth, and adds versions that never happened. Remove the replays first (below).
 
 ## Silver: current rows and every version, from the same views
 
@@ -87,8 +87,6 @@ def cdc_log_dedup():
 
 Size the watermark to how long a producer restart takes. A real change that repeats the same key and the same row image within the watermark is dropped too; that needs the same values written twice, faster than the key changes.
 
-**Tested:** after inserts, updates, deletes, a delete and reinsert of one key, a reinsert of a deleted key, and a producer killed and restarted, every version in the SCD type 2 tables matched the source's own change history in commit order. The current versions (`__END_AT IS NULL`) and the SCD type 1 tables equaled the source.
-
 ## Gold
 
 A materialized view over silver, for example each customer with the count and total of their orders, `CLUSTER BY` what readers filter on. It refreshes **incrementally**: the first update is a complete recompute, and later ones use `GROUP_AGGREGATE`. That works because AUTO CDC targets have row tracking and change data feed on. To see how a refresh ran, query `event_log('<pipeline id>')` for `event_type = 'planning_information'`. The pipeline events API returns those events without their details.
@@ -134,7 +132,7 @@ for name, columns in SCHEMA.items():
     define(name, columns)
 ```
 
-Then a schema change needs no code change: upload the new schema file, full-refresh the changed tables, and run a plain update. Tested end to end with the source and the producer on a laptop, the snapshot and schema in a managed Volume, and the change log through Zerobus. The results matched the setup with a reachable database and a Unity Catalog connection.
+Then a schema change needs no code change: upload the new schema file, full-refresh the changed tables, and run a plain update.
 
 ## When the source's schema changes
 
@@ -144,7 +142,7 @@ Then a schema change needs no code change: upload the new schema file, full-refr
 | Dropped column | No DDL | **Fails**: the cast of the missing field stops the flow with `INVALID_VARIANT_CAST` | Same: regenerate, full-refresh that table, plain update |
 | Retyped column (wider DECIMAL) | No DDL | Regenerate before values that need the new type arrive | Same |
 
-- **An update with `full_refresh_selection` runs only the selected tables.** Include the table's history table, and run a plain update afterwards so gold and other downstream tables catch up. In testing, gold kept a stale value until that plain update.
+- **An update with `full_refresh_selection` runs only the selected tables.** Include the table's history table, and run a plain update afterwards so gold and other downstream tables catch up: until then, they keep stale values.
 - **A full refresh reads the snapshot and the whole change log again**, so keep both for as long as silver may need rebuilding. A column added after T isn't in the snapshot: select it as `CAST(NULL AS <type>)` in the snapshot view.
 
 ## Related
